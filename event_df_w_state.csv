@@ -1,0 +1,773 @@
+date,event,State_raw,City,Postal Code,Venue,Venue Code,Latitude,Longitude,Home Team,Event Classification 1,Event Classification 2,Total spend,spend_magnitude,State,quarter,month,State_Name,state_lat,state_lon,zoom
+2025-04-27,NASCAR Cup Series at Talladega,AL,Talladega,35096,Talladega Superspeedway,,33.567,-86.0717,,Auto Racing,NASCAR,31079200.0,5.0,AL,2025Q2,2025-04,Alabama,32.7794,-86.8287,5
+2025-08-03,NASCAR Cup Series at Iowa,IA,Newton,50208,Iowa Speedway,,41.6613,-93.017,,Auto Racing,NASCAR,6375000.0,2.0,IA,2025Q3,2025-08,Iowa,42.0751,-93.496,5
+2025-09-01,Alaska State Fair,AK,Palmer,99645,Alaska State Fairgrounds (Palmer  AK),,61.6006,-149.1176,,Festival/Fair/Show,State/County Fair,52800000.0,5.0,AK,2025Q3,2025-09,Alaska,64.0685,-152.2782,3
+2025-09-13,Wisconsin at Alabama,AL,Tuscaloosa,35401,Bryant-Denny Stadium,,33.2083,-87.5504,Alabama,Sports,College Football,22217190.0,5.0,AL,2025Q3,2025-09,Alabama,32.7794,-86.8287,5
+2025-10-19,NASCAR Cup Series at Talladega,AL,Talladega,35096,Talladega Superspeedway,,33.567,-86.0717,,Auto Racing,NASCAR,30302220.0,5.0,AL,2025Q4,2025-10,Alabama,32.7794,-86.8287,5
+2025-09-06,UL-Monroe at Alabama,Alabama,Tuscaloosa,35401,Bryant Denny Stadium,,33.2083,-87.5504,Alabama Crimson Tide,Sports,College Football,22217190.0,5.0,AL,2025Q3,2025-09,Alabama,32.7794,-86.8287,5
+2025-09-06,Ball State at Auburn,Alabama,Auburn,36849,Jordan Hare Stadium,,32.6026,-85.4894,Auburn Tigers,Sports,College Football,16267520.0,4.0,AL,2025Q3,2025-09,Alabama,32.7794,-86.8287,5
+2025-09-13,Wisconsin at Alabama,Alabama,Tuscaloosa,35401,Bryant Denny Stadium,,33.2083,-87.5504,Alabama Crimson Tide,Sports,College Football,22217190.0,5.0,AL,2025Q3,2025-09,Alabama,32.7794,-86.8287,5
+2025-09-13,South Alabama at Auburn,Alabama,Auburn,36849,Jordan Hare Stadium,,32.6026,-85.4894,Auburn Tigers,Sports,College Football,16267520.0,4.0,AL,2025Q3,2025-09,Alabama,32.7794,-86.8287,5
+2025-10-04,Vanderbilt at Alabama,Alabama,Tuscaloosa,35401,Bryant Denny Stadium,,33.2083,-87.5504,Alabama Crimson Tide,Sports,College Football,22217190.0,5.0,AL,2025Q4,2025-10,Alabama,32.7794,-86.8287,5
+2025-10-11,Georgia at Auburn,Alabama,Auburn,36849,Jordan Hare Stadium,,32.6026,-85.4894,Auburn Tigers,Sports,College Football,16267520.0,4.0,AL,2025Q4,2025-10,Alabama,32.7794,-86.8287,5
+2025-10-18,Tennessee at Alabama,Alabama,Tuscaloosa,35401,Bryant Denny Stadium,,33.2083,-87.5504,Alabama Crimson Tide,Sports,College Football,22217190.0,5.0,AL,2025Q4,2025-10,Alabama,32.7794,-86.8287,5
+2025-10-18,Missouri at Auburn,Alabama,Auburn,36849,Jordan Hare Stadium,,32.6026,-85.4894,Auburn Tigers,Sports,College Football,16267520.0,4.0,AL,2025Q4,2025-10,Alabama,32.7794,-86.8287,5
+2025-11-01,Kentucky at Auburn,Alabama,Auburn,36849,Jordan Hare Stadium,,32.6026,-85.4894,Auburn Tigers,Sports,College Football,16267520.0,4.0,AL,2025Q4,2025-11,Alabama,32.7794,-86.8287,5
+2025-11-08,LSU at Alabama,Alabama,Tuscaloosa,35401,Bryant Denny Stadium,,33.2083,-87.5504,Alabama Crimson Tide,Sports,College Football,22217190.0,5.0,AL,2025Q4,2025-11,Alabama,32.7794,-86.8287,5
+2025-11-15,Oklahoma at Alabama,Alabama,Tuscaloosa,35401,Bryant Denny Stadium,,33.2083,-87.5504,Alabama Crimson Tide,Sports,College Football,22217190.0,5.0,AL,2025Q4,2025-11,Alabama,32.7794,-86.8287,5
+2025-11-22,Eastern Illinois at Alabama,Alabama,Tuscaloosa,35401,Bryant Denny Stadium,,33.2083,-87.5504,Alabama Crimson Tide,Sports,College Football,22217190.0,5.0,AL,2025Q4,2025-11,Alabama,32.7794,-86.8287,5
+2025-11-22,Mercer at Auburn,Alabama,Auburn,36849,Jordan Hare Stadium,,32.6026,-85.4894,Auburn Tigers,Sports,College Football,16267520.0,4.0,AL,2025Q4,2025-11,Alabama,32.7794,-86.8287,5
+2025-11-29,Alabama at Auburn,Alabama,Auburn,36849,Jordan Hare Stadium,,32.6026,-85.4894,Auburn Tigers,Sports,College Football,16267520.0,4.0,AL,2025Q4,2025-11,Alabama,32.7794,-86.8287,5
+2025-10-19,Arkansas State Fair,AR,Little Rock,NA000,Arkansas State Fairgrounds (Little Rock  AR),,34.7175,-92.3387,,Festival/Fair/Show,State/County Fair,70400000.0,5.0,AR,2025Q4,2025-10,Arkansas,34.8938,-92.4426,5
+2025-09-14,Carolina Panthers at Arizona Cardinals,Arizona,Glendale,85305,State Farm Stadium,,33.5276,-112.2626,Arizona Cardinals,Sports,Pro Football,11104510.0,3.0,AZ,2025Q3,2025-09,Arizona,34.2744,-111.6602,5
+2025-09-25,Seattle Seahawks at Arizona Cardinals ,Arizona,Glendale,85305,State Farm Stadium,,33.5276,-112.2626,Arizona Cardinals,Sports,Pro Football,11104510.0,3.0,AZ,2025Q3,2025-09,Arizona,34.2744,-111.6602,5
+2025-10-05,Tennessee Titans at Arizona Cardinals,Arizona,Glendale,85305,State Farm Stadium,,33.5276,-112.2626,Arizona Cardinals,Sports,Pro Football,11104510.0,3.0,AZ,2025Q4,2025-10,Arizona,34.2744,-111.6602,5
+2025-10-19,Green Bay Packers at Arizona Cardinals,Arizona,Glendale,85305,State Farm Stadium,,33.5276,-112.2626,Arizona Cardinals,Sports,Pro Football,11104510.0,3.0,AZ,2025Q4,2025-10,Arizona,34.2744,-111.6602,5
+2025-11-16,San Francisco 49ers at Arizona Cardinals,Arizona,Glendale,85305,State Farm Stadium,,33.5276,-112.2626,Arizona Cardinals,Sports,Pro Football,11104510.0,3.0,AZ,2025Q4,2025-11,Arizona,34.2744,-111.6602,5
+2025-11-23,Jacksonville Jaguars at Arizona Cardinals,Arizona,Glendale,85305,State Farm Stadium,,33.5276,-112.2626,Arizona Cardinals,Sports,Pro Football,11104510.0,3.0,AZ,2025Q4,2025-11,Arizona,34.2744,-111.6602,5
+2025-12-07,Los Angeles Rams at Arizona Cardinals,Arizona,Glendale,85305,State Farm Stadium,,33.5276,-112.2626,Arizona Cardinals,Sports,Pro Football,11104510.0,3.0,AZ,2025Q4,2025-12,Arizona,34.2744,-111.6602,5
+2025-12-21,Atlanta Falcons at Arizona Cardinals,Arizona,Glendale,85305,State Farm Stadium,,33.5276,-112.2626,Arizona Cardinals,Sports,Pro Football,11104510.0,3.0,AZ,2025Q4,2025-12,Arizona,34.2744,-111.6602,5
+2025-08-30,Alabama A&M at Arkansas,Arkansas,Fayetteville,72701,Razorback Stadium,,36.0687,-94.1781,Arkansas Razorbacks,Sports,College Football,,,AK,2025Q3,2025-08,Alaska,64.0685,-152.2782,3
+2025-09-06,Arkansas State at Arkansas (Little Rock),Arkansas,Little Rock,72205,War Memorial Stadium,,34.7361,-92.3356,Arkansas Baptist Buffaloes,Sports,College Football,5088600.0,2.0,AK,2025Q3,2025-09,Alaska,64.0685,-152.2782,3
+2025-09-27,Notre Dame at Arkansas,Arkansas,Fayetteville,72701,Razorback Stadium,,36.0687,-94.1781,Arkansas Razorbacks,Sports,College Football,10280520.0,3.0,AK,2025Q3,2025-09,Alaska,64.0685,-152.2782,3
+2025-10-18,Texas A&M at Arkansas,Arkansas,Fayetteville,72701,Razorback Stadium,,36.0687,-94.1781,Arkansas Razorbacks,Sports,College Football,10280520.0,3.0,AK,2025Q4,2025-10,Alaska,64.0685,-152.2782,3
+2025-10-25,Auburn at Arkansas,Arkansas,Fayetteville,72701,Razorback Stadium,,36.0687,-94.1781,Arkansas Razorbacks,Sports,College Football,10280520.0,3.0,AK,2025Q4,2025-10,Alaska,64.0685,-152.2782,3
+2025-11-01,Mississippi State at Arkansas,Arkansas,Fayetteville,72701,Razorback Stadium,,36.0687,-94.1781,Arkansas Razorbacks,Sports,College Football,10280520.0,3.0,AK,2025Q4,2025-11,Alaska,64.0685,-152.2782,3
+2025-11-29,Missouri at Arkansas,Arkansas,Fayetteville,72701,Razorback Stadium,,36.0687,-94.1781,Arkansas Razorbacks,Sports,College Football,10280520.0,3.0,AK,2025Q4,2025-11,Alaska,64.0685,-152.2782,3
+2025-03-09,NASCAR Cup Series at Phoenix,AZ,Avondale,85323,Phoenix Raceway,,33.3743,-112.309,,Auto Racing,NASCAR,19293330.0,4.0,AZ,2025Q1,2025-03,Arizona,34.2744,-111.6602,5
+2025-10-26,Arizona State Fair,AZ,Phoenix,77065,Arizona State Fairgrounds (Phoenix  AZ),,33.4468,-112.0965,,Festival/Fair/Show,State/County Fair,211200000.0,5.0,AZ,2025Q4,2025-10,Arizona,34.2744,-111.6602,5
+2025-11-02,NASCAR Cup Series at Phoenix,AZ,Avondale,85323,Phoenix Raceway,,33.3743,-112.309,,Auto Racing,NASCAR,22968250.0,5.0,AZ,2025Q4,2025-11,Arizona,34.2744,-111.6602,5
+2025-06-13,NASCAR Cup Series at Sonoma,CA,Sonoma,95476,Sonoma Raceway,,38.1616,-122.4545,,Auto Racing,NASCAR,14569530.0,3.0,CA,2025Q2,2025-06,California,37.1841,-119.4696,5
+2025-08-03,Hard Summer,CA,Los Angeles area,NA000,NOS Event Center / LA festival venues,,34.0739,-117.2731,,Festival/Fair/Show,Music Festival,56625000.0,5.0,CA,2025Q3,2025-08,California,37.1841,-119.4696,5
+2025-08-10,Outside Lands,CA,San Francisco,94122,Golden Gate Park (San Francisco  CA),,37.7694,-122.4862,,Festival/Fair/Show,Music Festival,83050000.0,5.0,CA,2025Q3,2025-08,California,37.1841,-119.4696,5
+2025-08-30,Utah at UCLA,CA,Pasadena,91103,Rose Bowl,,34.1613,-118.1675,UCLA,Sports,College Football,25856601.5,5.0,CA,2025Q3,2025-08,California,37.1841,-119.4696,5
+2025-08-30,Missouri State at USC,CA,Los Angeles,90037,Los Angeles Memorial Coliseum,,34.0138,-118.2859,USC,Sports,College Football,22339375.0,5.0,CA,2025Q3,2025-08,California,37.1841,-119.4696,5
+2025-09-06,Texas Southern at California,CA,Berkeley,94720,California Memorial Stadium,,37.8719,-122.2509,California,Sports,College Football,15542100.0,4.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-06,Georgia Southern at USC,CA,Los Angeles,90037,Los Angeles Memorial Coliseum,,34.0138,-118.2859,USC,Sports,College Football,22339375.0,5.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-12,New Mexico at UCLA,CA,Pasadena,91103,Rose Bowl,,34.1613,-118.1675,UCLA,Sports,College Football,25856601.5,5.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-13,Minnesota at California,CA,Berkeley,94720,California Memorial Stadium,,37.8719,-122.25,California,Sports,College Football,22654915.5,5.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-13,Boston College at Stanford,CA,Stanford,94305,Stanford Stadium,,37.4349,-122.1614,Stanford,Sports,College Football,18282733.92,4.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-13,Minnesota at California,CA,Berkeley,94720,California Memorial Stadium,,37.8719,-122.2509,California,Sports,College Football,15542100.0,4.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-20,California at San Diego State,CA,San Diego,92108,Snapdragon Stadium,,32.7839,-117.1246,San Diego State,Sports,College Football,12698700.0,3.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-20,Michigan State at USC,CA,Los Angeles,90037,Los Angeles Memorial Coliseum,,34.0138,-118.2859,USC,Sports,College Football,22339375.0,5.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-27,San Jose State at Stanford,CA,Stanford,94305,Stanford Stadium,,37.4349,-122.1614,Stanford,Sports,College Football,18282733.92,4.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-10-04,Duke at California,CA,Berkeley,94720,California Memorial Stadium,,37.8719,-122.2509,California,Sports,College Football,15542100.0,4.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-10-04,Penn State at UCLA,CA,Pasadena,91103,Rose Bowl,,34.1613,-118.1675,UCLA,Sports,College Football,25856601.5,5.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-10-05,Hardly Strictly Bluegrass,CA,San Francisco,94122,Golden Gate Park (San Francisco  CA),,30.2777,-95.8357,,Festival/Fair/Show,Other,188750000.0,5.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-10-11,Michigan at USC,CA,Los Angeles,90037,Los Angeles Memorial Coliseum,,34.0138,-118.2859,USC,Sports,College Football,22339375.0,5.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-10-17,North Carolina at California,CA,Berkeley,94720,California Memorial Stadium,,37.8719,-122.2509,California,Sports,College Football,15542100.0,4.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-10-18,Florida State at Stanford,CA,Stanford,94305,Stanford Stadium,,37.4349,-122.1614,Stanford,Sports,College Football,18282733.92,4.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-10-18,Maryland at UCLA,CA,Pasadena,91103,Rose Bowl,,34.1613,-118.1675,UCLA,Sports,College Football,25856601.5,5.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-11-01,Pitt at Stanford,CA,Stanford,94305,Stanford Stadium,,37.4349,-122.1614,Stanford,Sports,College Football,18282733.92,4.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-01,Virginia at California,CA,Berkeley,94720,California Memorial Stadium,,37.8719,-122.2509,California,Sports,College Football,15542100.0,4.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-07,Northwestern at USC,CA,Los Angeles,90037,Los Angeles Memorial Coliseum,,34.0138,-118.2859,USC,Sports,College Football,22339375.0,5.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-08,Nebraska at UCLA,CA,Pasadena,91103,Rose Bowl,,34.1613,-118.1675,UCLA,Sports,College Football,25856601.5,5.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-15,Iowa at USC,CA,Los Angeles,90037,Los Angeles Memorial Coliseum,,34.0138,-118.2859,USC,Sports,College Football,22339375.0,5.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-22,California at Stanford,CA,Stanford,94305,Stanford Stadium,,37.4349,-122.1614,Stanford,Sports,College Football,18282733.92,4.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-22,Washington at UCLA,CA,Pasadena,91103,Rose Bowl,,34.1613,-118.1675,UCLA,Sports,College Football,25856601.5,5.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-29,Notre Dame at Stanford,CA,Stanford,94305,Stanford Stadium,,37.4349,-122.1614,Stanford,Sports,College Football,18282733.92,4.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-29,SMU at California,CA,Berkeley,94720,California Memorial Stadium,,37.8719,-122.2509,California,Sports,College Football,15542100.0,4.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-29,UCLA at USC,CA,Los Angeles,90037,Los Angeles Memorial Coliseum,,34.0138,-118.2859,USC,Sports,College Football,22339375.0,5.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-09-07,Houston Texans at Los Angeles Rams,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-21,Denver Broncos at Los Angeles Chargers,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-21,Arizona Cardinals at San Francisco 49ers,California,Santa Clara,95054,Levi's Stadium,,37.403,-121.97,San Francisco 49ers,Sports,Pro Football,14437060.0,3.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-28,Indianapolis Colts at Los Angeles Rams,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-09-28,Jacksonville Jaguars at San Francisco 49ers,California,Santa Clara,95054,Levi's Stadium,,37.403,-121.97,San Francisco 49ers,Sports,Pro Football,14437060.0,3.0,CA,2025Q3,2025-09,California,37.1841,-119.4696,5
+2025-10-02,San Francisco 49ers at Los Angeles Rams,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-10-05,Washington Commanders at Los Angeles Chargers,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-10-19,Indianapolis Colts at Los Angeles Chargers,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-10-19,Atlanta Falcons at San Francisco 49ers,California,Santa Clara,95054,Levi's Stadium,,37.403,-121.97,San Francisco 49ers,Sports,Pro Football,14437060.0,3.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-10-23,Minnesota Vikings at Los Angeles Chargers,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-10,California,37.1841,-119.4696,5
+2025-11-02,New Orleans Saints at Los Angeles Rams,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-09,Pittsburgh Steelers at Los Angeles Chargers,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-09,Los Angeles Rams at San Francisco 49ers,California,Santa Clara,95054,Levi's Stadium,,37.403,-121.97,San Francisco 49ers,Sports,Pro Football,14437060.0,3.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-16,Seattle Seahawks at Los Angeles Rams,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-23,Tampa Bay Buccaneers at Los Angeles Rams,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-24,Carolina Panthers at San Francisco 49ers,California,Santa Clara,95054,Levi's Stadium,,37.403,-121.97,San Francisco 49ers,Sports,Pro Football,14437060.0,3.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-11-30,Las Vegas Raiders at Los Angeles Chargers,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-11,California,37.1841,-119.4696,5
+2025-12-08,Philadelphia Eagles at Los Angeles Chargers,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-12,California,37.1841,-119.4696,5
+2025-12-14,Detroit Lions at Los Angeles Rams,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-12,California,37.1841,-119.4696,5
+2025-12-14,Tennessee Titans at San Francisco 49ers,California,Santa Clara,95054,Levi's Stadium,,37.403,-121.97,San Francisco 49ers,Sports,Pro Football,14437060.0,3.0,CA,2025Q4,2025-12,California,37.1841,-119.4696,5
+2025-12-27,Houston Texans at Los Angeles Chargers,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2025Q4,2025-12,California,37.1841,-119.4696,5
+2025-12-28,Chicago Bears at San Francisco 49ers,California,Santa Clara,95054,Levi's Stadium,,37.403,-121.97,San Francisco 49ers,Sports,Pro Football,14437060.0,3.0,CA,2025Q4,2025-12,California,37.1841,-119.4696,5
+2026-01-03,Arizona Cardinals at Los Angeles Rams,California,Inglewood,90301,SoFi Stadium,,33.9535,-118.3392,LA Rams/Chargers,Sports,Pro Football,14593062.4,3.0,CA,2026Q1,2026-01,California,37.1841,-119.4696,5
+2026-01-03,Seattle Seahawks at San Francisco 49ers,California,Santa Clara,95054,Levi's Stadium,,37.403,-121.97,San Francisco 49ers,Sports,Pro Football,14437060.0,3.0,CA,2026Q1,2026-01,California,37.1841,-119.4696,5
+2025-08-29,Georgia Tech at Colorado,CO,Boulder,80309,Folsom Field,,40.0095,-105.2669,Colorado,Sports,College Football,12663680.05,3.0,CO,2025Q3,2025-08,Colorado,38.9972,-105.5478,5
+2025-09-01,A Taste of Colorado,CO,Denver,NA000,Civic Center Park (Denver  CO  open-air),,35.0844,-106.6504,,Festival/Fair/Show,Food & Drink,149375000.0,5.0,CO,2025Q3,2025-09,Colorado,38.9972,-105.5478,5
+2025-09-01,Colorado State Fair,CO,Pueblo,81003,Colorado State Fairgrounds (Pueblo  CO),,38.2544,-104.6265,,Festival/Fair/Show,State/County Fair,88000000.0,5.0,CO,2025Q3,2025-09,Colorado,38.9972,-105.5478,5
+2025-09-07,Tennessee Titans at Denver Broncos,Colorado,Denver,80204,Empower Field at Mile High,,39.7439,-105.0201,Denver Broncos,Sports,Pro Football,14513231.25,3.0,CO,2025Q3,2025-09,Colorado,38.9972,-105.5478,5
+2025-09-29,Cincinnati Bengals at Denver Broncos ,Colorado,Denver,80204,Empower Field at Mile High,,39.7439,-105.0201,Denver Broncos,Sports,Pro Football,14513231.25,3.0,CO,2025Q3,2025-09,Colorado,38.9972,-105.5478,5
+2025-10-19,New York Giants at Denver Broncos,Colorado,Denver,80204,Empower Field at Mile High,,39.7439,-105.0201,Denver Broncos,Sports,Pro Football,14513231.25,3.0,CO,2025Q4,2025-10,Colorado,38.9972,-105.5478,5
+2025-10-26,Dallas Cowboys at Denver Broncos,Colorado,Denver,80204,Empower Field at Mile High,,39.7439,-105.0201,Denver Broncos,Sports,Pro Football,14513231.25,3.0,CO,2025Q4,2025-10,Colorado,38.9972,-105.5478,5
+2025-11-06,Las Vegas Raiders at Denver Broncos ,Colorado,Denver,80204,Empower Field at Mile High,,39.7439,-105.0201,Denver Broncos,Sports,Pro Football,14513231.25,3.0,CO,2025Q4,2025-11,Colorado,38.9972,-105.5478,5
+2025-11-16,Kansas City Chiefs at Denver Broncos,Colorado,Denver,80204,Empower Field at Mile High,,39.7439,-105.0201,Denver Broncos,Sports,Pro Football,14513231.25,3.0,CO,2025Q4,2025-11,Colorado,38.9972,-105.5478,5
+2025-12-14,Green Bay Packers at Denver Broncos,Colorado,Denver,80204,Empower Field at Mile High,,39.7439,-105.0201,Denver Broncos,Sports,Pro Football,14513231.25,3.0,CO,2025Q4,2025-12,Colorado,38.9972,-105.5478,5
+2025-12-21,Jacksonville Jaguars at Denver Broncos,Colorado,Denver,80204,Empower Field at Mile High,,39.7439,-105.0201,Denver Broncos,Sports,Pro Football,14513231.25,3.0,CO,2025Q4,2025-12,Colorado,38.9972,-105.5478,5
+2026-01-03,Los Angeles Chargers at Denver Broncos,Colorado,Denver,80204,Empower Field at Mile High,,39.7439,-105.0201,Denver Broncos,Sports,Pro Football,14513231.25,3.0,CO,2026Q1,2026-01,Colorado,38.9972,-105.5478,5
+2025-11-08,Duke at UConn,CT,East Hartford,06118,Pratt & Whitney Stadium at Rentschler Field,,41.7591,-72.6189,UConn,Sports,College Football,11466124.25,3.0,CT,2025Q4,2025-11,Connecticut,41.6219,-72.7273,7
+2025-07-20,NASCAR Cup Series at Dover,DE,Dover,19901,Dover Motor Speedway,,39.1899,-75.5306,,Auto Racing,NASCAR,11124000.0,3.0,DE,2025Q3,2025-07,Delaware,38.9896,-75.505,7
+2025-02-13,Duel #1 and Duel #2,FL,Daytona Beach,32114,Daytona International Speedway,,29.1852,-81.0705,,Auto Racing,NASCAR,86798600.0,5.0,FL,2025Q1,2025-02,Florida,28.6305,-82.4497,5
+2025-02-16,Daytona 500,FL,Daytona Beach,32114,Daytona International Speedway,,29.1852,-81.0705,,Auto Racing,NASCAR,86798600.0,5.0,FL,2025Q1,2025-02,Florida,28.6305,-82.4497,5
+2025-03-23,NASCAR Cup Series at Miami,FL,Homestead,33035,Homestead-Miami Speedway,,25.4495,-80.4089,,Auto Racing,NASCAR,27663900.0,5.0,FL,2025Q1,2025-03,Florida,28.6305,-82.4497,5
+2025-08-23,NASCAR Cup Series at Daytona,FL,Daytona Beach,32114,Daytona International Speedway,,29.1852,-81.0705,,Auto Racing,NASCAR,86798600.0,5.0,FL,2025Q3,2025-08,Florida,28.6305,-82.4497,5
+2025-08-30,Alabama at Florida State,FL,Tallahassee,32304,Bobby Bowden Field at Doak S. Campbell Stadium,,30.4381,-84.3049,Florida State,Sports,College Football,19929780.0,4.0,FL,2025Q3,2025-08,Florida,28.6305,-82.4497,5
+2025-08-31,Notre Dame at Miami,FL,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami,Sports,College Football,18830219.5,4.0,FL,2025Q3,2025-08,Florida,28.6305,-82.4497,5
+2025-09-06,Texas A&M–Commerce at Florida State,FL,Tallahassee,32304,Bobby Bowden Field at Doak S. Campbell Stadium,,30.4381,-84.3049,Florida State,Sports,College Football,19929780.0,4.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-06,Bethune-Cookman at Miami,FL,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami,Sports,College Football,18830219.5,4.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-13,South Florida at Miami,FL,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami,Sports,College Football,18830219.5,4.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-20,Kent State at Florida State,FL,Tallahassee,32304,Bobby Bowden Field at Doak S. Campbell Stadium,,30.4381,-84.3049,Florida State,Sports,College Football,19929780.0,4.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-20,North Carolina at UCF,FL,Orlando,32816,FBC Mortgage Stadium,,28.6075,-81.1995,UCF,Sports,College Football,10906215.75,3.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-20,Florida at Miami,FL,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami,Sports,College Football,18830219.5,4.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-10-04,Miami at Florida State,FL,Tallahassee,32304,Bobby Bowden Field at Doak S. Campbell Stadium,,30.4381,-84.3049,Florida State,Sports,College Football,19929780.0,4.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-10-11,Pitt at Florida State,FL,Tallahassee,32304,Bobby Bowden Field at Doak S. Campbell Stadium,,30.4381,-84.3049,Florida State,Sports,College Football,19929780.0,4.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-10-12,Miami Carnival,FL,Miami,33132,Citywide: Parade routes + fairgrounds,,40.7128,-74.006,,Festival/Fair/Show,City/Culture Festival,23625000.0,5.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-10-17,Louisville at Miami,FL,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami,Sports,College Football,18830219.5,4.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-10-25,Stanford at Miami,FL,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami,Sports,College Football,18830219.5,4.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-11-01,Wake Forest at Florida State,FL,Tallahassee,32304,Bobby Bowden Field at Doak S. Campbell Stadium,,30.4381,-84.3049,Florida State,Sports,College Football,19929780.0,4.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-08,Syracuse at Miami,FL,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami,Sports,College Football,18830219.5,4.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-15,Virginia Tech at Florida State,FL,Tallahassee,32304,Bobby Bowden Field at Doak S. Campbell Stadium,,30.4381,-84.3049,Florida State,Sports,College Football,19929780.0,4.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-15,NC State at Miami,FL,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami,Sports,College Football,18830219.5,4.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-29,Florida State at Florida,FL,Gainesville,32611,Ben Hill Griffin Stadium,,29.6499,-82.348,Florida,Sports,College Football,22612502.76,5.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-12-07,Art Basel Miami Beach (citywide arts week),FL,Miami Beach,33139,Miami Beach Convention Center + citywide galleries/events,,25.7929,-80.1353,,Festival/Fair/Show,Film/Arts Festival,42800000.0,5.0,FL,2025Q4,2025-12,Florida,28.6305,-82.4497,5
+2025-08-30,Alabama at Florida State,Florida,Tallahassee,32304,Doak S. Campbell Stadium,,30.4381,-84.3043,Florida State Seminoles,Sports,College Football,,,FL,2025Q3,2025-08,Florida,28.6305,-82.4497,5
+2025-08-30,Long Island at Florida,Florida,Gainesville,32611,Ben Hill Griffin Stadium,,29.649,-82.348,Florida Gators,Sports,College Football,22472560.0,5.0,FL,2025Q3,2025-08,Florida,28.6305,-82.4497,5
+2025-09-06,South Florida at Florida,Florida,Gainesville,32611,Ben Hill Griffin Stadium,,29.649,-82.348,Florida Gators,Sports,College Football,22472560.0,5.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-07,Carolina Panthers at Jacksonville Jaguars,Florida,Jacksonville,32202,TIAA Bank Field,,30.3239,-81.6373,Jacksonville Jaguars,Sports,Pro Football,9748262.5,2.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-14,New England Patriots at Miami Dolphins,Florida,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami Dolphins,Sports,Pro Football,14686564.92,3.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-20,Florida at Miami,Florida,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami Dolphins,Sports,College Football,14588766.75,3.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-21,Houston Texans at Jacksonville Jaguars,Florida,Jacksonville,32202,TIAA Bank Field,,30.3239,-81.6373,Jacksonville Jaguars,Sports,Pro Football,9748262.5,2.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-21,New York Jets at Tampa Bay Buccaneers,Florida,Tampa,33607,Raymond James Stadium,,27.9759,-82.5033,Tampa Bay Buccaneers,Sports,Pro Football,12510071.7,3.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-28,Philadelphia Eagles at Tampa Bay Buccaneers,Florida,Tampa,33607,Raymond James Stadium,,27.9759,-82.5033,Tampa Bay Buccaneers,Sports,Pro Football,12510071.7,3.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-09-29,New York Jets at Miami Dolphins,Florida,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami Dolphins,Sports,Pro Football,14686564.92,3.0,FL,2025Q3,2025-09,Florida,28.6305,-82.4497,5
+2025-10-04,Texas at Florida,Florida,Gainesville,32611,Ben Hill Griffin Stadium,,29.649,-82.348,Florida Gators,Sports,College Football,22472560.0,5.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-10-06,Kansas City Chiefs at Jacksonville Jaguars ,Florida,Jacksonville,32202,TIAA Bank Field,,30.3239,-81.6373,Jacksonville Jaguars,Sports,Pro Football,9748262.5,2.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-10-12,Seattle Seahawks at Jacksonville Jaguars,Florida,Jacksonville,32202,TIAA Bank Field,,30.3239,-81.6373,Jacksonville Jaguars,Sports,Pro Football,9748262.5,2.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-10-12,Los Angeles Chargers at Miami Dolphins,Florida,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami Dolphins,Sports,Pro Football,14686564.92,3.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-10-12,San Francisco 49ers at Tampa Bay Buccaneers,Florida,Tampa,33607,Raymond James Stadium,,27.9759,-82.5033,Tampa Bay Buccaneers,Sports,Pro Football,12510071.7,3.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-10-18,Mississippi State at Florida,Florida,Gainesville,32611,Ben Hill Griffin Stadium,,29.649,-82.348,Florida Gators,Sports,College Football,22472560.0,5.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-10-30,Baltimore Ravens at Miami Dolphins,Florida,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami Dolphins,Sports,Pro Football,14686564.92,3.0,FL,2025Q4,2025-10,Florida,28.6305,-82.4497,5
+2025-11-01,Georgia vs. Florida (Jacksonville),Florida,Jacksonville,32202,EverBank Stadium,,30.3239,-81.6373,Jacksonville Jaguars,Sports,College Football,9748262.5,2.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-09,Buffalo Bills at Miami Dolphins,Florida,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami Dolphins,Sports,Pro Football,14686564.92,3.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-09,New England Patriots at Tampa Bay Buccaneers,Florida,Tampa,33607,Raymond James Stadium,,27.9759,-82.5033,Tampa Bay Buccaneers,Sports,Pro Football,12510071.7,3.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-16,Los Angeles Chargers at Jacksonville Jaguars,Florida,Jacksonville,32202,TIAA Bank Field,,30.3239,-81.6373,Jacksonville Jaguars,Sports,Pro Football,9748262.5,2.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-21,IAAPA Expo,Florida,"Orlando, FL",NA000,Orange Parks County Convention Center,,28.4258,-81.4695,,Convention,Amusement/Attractions,16340000.0,4.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-22,Tennessee at Florida,Florida,Gainesville,32611,Ben Hill Griffin Stadium,,29.649,-82.348,Florida Gators,Sports,College Football,22472560.0,5.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-29,Florida State at Florida,Florida,Gainesville,32611,Ben Hill Griffin Stadium,,29.649,-82.348,Florida Gators,Sports,College Football,22472560.0,5.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-30,New Orleans Saints at Miami Dolphins,Florida,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami Dolphins,Sports,Pro Football,14686564.92,3.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-11-30,Arizona Cardinals at Tampa Bay Buccaneers,Florida,Tampa,33607,Raymond James Stadium,,27.9759,-82.5033,Tampa Bay Buccaneers,Sports,Pro Football,12510071.7,3.0,FL,2025Q4,2025-11,Florida,28.6305,-82.4497,5
+2025-12-05,I/ITSEC,Florida,"Orlando, FL",NA000,Orange County Convention Center,,28.4258,-81.4695,,Convention,Military/Simulation,7310000.0,2.0,FL,2025Q4,2025-12,Florida,28.6305,-82.4497,5
+2025-12-07,Indianapolis Colts at Jacksonville Jaguars,Florida,Jacksonville,32202,TIAA Bank Field,,30.3239,-81.6373,Jacksonville Jaguars,Sports,Pro Football,9748262.5,2.0,FL,2025Q4,2025-12,Florida,28.6305,-82.4497,5
+2025-12-07,New Orleans Saints at Tampa Bay Buccaneers,Florida,Tampa,33607,Raymond James Stadium,,27.9759,-82.5033,Tampa Bay Buccaneers,Sports,Pro Football,12510071.7,3.0,FL,2025Q4,2025-12,Florida,28.6305,-82.4497,5
+2025-12-11,Atlanta Falcons at Tampa Bay Buccaneers,Florida,Tampa,33607,Raymond James Stadium,,27.9759,-82.5033,Tampa Bay Buccaneers,Sports,Pro Football,12510071.7,3.0,FL,2025Q4,2025-12,Florida,28.6305,-82.4497,5
+2025-12-14,New York Jets at Jacksonville Jaguars,Florida,Jacksonville,32202,TIAA Bank Field,,30.3239,-81.6373,Jacksonville Jaguars,Sports,Pro Football,9748262.5,2.0,FL,2025Q4,2025-12,Florida,28.6305,-82.4497,5
+2025-12-21,Cincinnati Bengals at Miami Dolphins,Florida,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami Dolphins,Sports,Pro Football,14686564.92,3.0,FL,2025Q4,2025-12,Florida,28.6305,-82.4497,5
+2025-12-28,Tampa Bay Buccaneers at Miami Dolphins,Florida,Miami Gardens,33056,Hard Rock Stadium,,25.958,-80.2389,Miami Dolphins,Sports,Pro Football,14686564.92,3.0,FL,2025Q4,2025-12,Florida,28.6305,-82.4497,5
+2026-01-03,Tennessee Titans at Jacksonville Jaguars,Florida,Jacksonville,32202,TIAA Bank Field,,30.3239,-81.6373,Jacksonville Jaguars,Sports,Pro Football,9748262.5,2.0,FL,2026Q1,2026-01,Florida,28.6305,-82.4497,5
+2026-01-03,Carolina Panthers at Tampa Bay Buccaneers,Florida,Tampa,33607,Raymond James Stadium,,27.9759,-82.5033,Tampa Bay Buccaneers,Sports,Pro Football,12510071.7,3.0,FL,2026Q1,2026-01,Florida,28.6305,-82.4497,5
+2025-02-23,NASCAR Cup Series at Atlanta,GA,Hampton,30228,Atlanta Motor Speedway,,33.382,-84.317,,Auto Racing,NASCAR,32520510.0,5.0,GA,2025Q1,2025-02,Georgia,32.6415,-83.4426,5
+2025-06-28,NASCAR Cup Series at Atlanta,GA,Hampton,30228,Atlanta Motor Speedway,,33.382,-84.317,,Auto Racing,NASCAR,23322790.0,5.0,GA,2025Q2,2025-06,Georgia,32.6415,-83.4426,5
+2025-08-30,Syracuse vs. Tennessee,GA,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Neutral site,Sports,College Football,13536150.0,3.0,GA,2025Q3,2025-08,Georgia,32.6415,-83.4426,5
+2025-08-31,Virginia Tech vs. South Carolina,GA,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Neutral site,Sports,College Football,13536150.0,3.0,GA,2025Q3,2025-08,Georgia,32.6415,-83.4426,5
+2025-09-06,Gardner-Webb at Georgia Tech,GA,Atlanta,30332,Bobby Dodd Stadium at Historic Grant Field,,33.7726,-84.3927,Georgia Tech,Sports,College Football,11158400.0,3.0,GA,2025Q3,2025-09,Georgia,32.6415,-83.4426,5
+2025-09-13,Clemson at Georgia Tech,GA,Atlanta,30332,Bobby Dodd Stadium at Historic Grant Field,,33.7726,-84.3927,Georgia Tech,Sports,College Football,11158400.0,3.0,GA,2025Q3,2025-09,Georgia,32.6415,-83.4426,5
+2025-09-20,Temple at Georgia Tech,GA,Atlanta,30332,Bobby Dodd Stadium at Historic Grant Field,,33.7726,-84.3927,Georgia Tech,Sports,College Football,11158400.0,3.0,GA,2025Q3,2025-09,Georgia,32.6415,-83.4426,5
+2025-10-11,Virginia Tech at Georgia Tech,GA,Atlanta,30332,Bobby Dodd Stadium at Historic Grant Field,,33.7726,-84.3927,Georgia Tech,Sports,College Football,11158400.0,3.0,GA,2025Q4,2025-10,Georgia,32.6415,-83.4426,5
+2025-10-12,Georgia National Fair,GA,Perry,31069,Georgia National Fairgrounds (Perry  GA),,32.4575,-83.7316,,Festival/Fair/Show,Other,88000000.0,5.0,GA,2025Q4,2025-10,Georgia,32.6415,-83.4426,5
+2025-10-25,Syracuse at Georgia Tech,GA,Atlanta,30332,Bobby Dodd Stadium at Historic Grant Field,,33.7726,-84.3927,Georgia Tech,Sports,College Football,11158400.0,3.0,GA,2025Q4,2025-10,Georgia,32.6415,-83.4426,5
+2025-11-22,Pitt at Georgia Tech,GA,Atlanta,30332,Bobby Dodd Stadium at Historic Grant Field,,33.7726,-84.3927,Georgia Tech,Sports,College Football,11158400.0,3.0,GA,2025Q4,2025-11,Georgia,32.6415,-83.4426,5
+2025-11-28,Georgia at Georgia Tech,GA,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Georgia Tech,Sports,College Football,13536150.0,3.0,GA,2025Q4,2025-11,Georgia,32.6415,-83.4426,5
+2025-08-30,Marshall at Georgia,Georgia,Athens,30602,Sanford Stadium,,33.9498,-83.3735,Georgia Bulldogs,Sports,College Football,,,GA,2025Q3,2025-08,Georgia,32.6415,-83.4426,5
+2025-08-30,Tennessee vs. Syracuse (Atlanta),Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,College Football,14045350.0,3.0,GA,2025Q3,2025-08,Georgia,32.6415,-83.4426,5
+2025-08-31,South Carolina vs. Virginia Tech (Atlanta),Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,College Football,14045350.0,3.0,GA,2025Q3,2025-08,Georgia,32.6415,-83.4426,5
+2025-09-06,Austin Peay at Georgia,Georgia,Athens,30602,Sanford Stadium,,33.9498,-83.3735,Georgia Bulldogs,Sports,College Football,18131270.0,4.0,GA,2025Q3,2025-09,Georgia,32.6415,-83.4426,5
+2025-09-07,Tampa Bay Buccaneers at Atlanta Falcons,Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,Pro Football,13536150.0,3.0,GA,2025Q3,2025-09,Georgia,32.6415,-83.4426,5
+2025-09-27,Alabama at Georgia,Georgia,Athens,30602,Sanford Stadium,,33.9498,-83.3735,Georgia Bulldogs,Sports,College Football,18131270.0,4.0,GA,2025Q3,2025-09,Georgia,32.6415,-83.4426,5
+2025-09-28,Washington Commanders at Atlanta Falcons,Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,Pro Football,13536150.0,3.0,GA,2025Q3,2025-09,Georgia,32.6415,-83.4426,5
+2025-10-04,Kentucky at Georgia,Georgia,Athens,30602,Sanford Stadium,,33.9498,-83.3735,Georgia Bulldogs,Sports,College Football,18131270.0,4.0,GA,2025Q4,2025-10,Georgia,32.6415,-83.4426,5
+2025-10-13,Buffalo Bills at Atlanta Falcons,Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,Pro Football,13536150.0,3.0,GA,2025Q4,2025-10,Georgia,32.6415,-83.4426,5
+2025-10-18,Ole Miss at Georgia,Georgia,Athens,30602,Sanford Stadium,,33.9498,-83.3735,Georgia Bulldogs,Sports,College Football,18131270.0,4.0,GA,2025Q4,2025-10,Georgia,32.6415,-83.4426,5
+2025-10-26,Miami Dolphins at Atlanta Falcons,Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,Pro Football,13536150.0,3.0,GA,2025Q4,2025-10,Georgia,32.6415,-83.4426,5
+2025-11-15,Texas at Georgia,Georgia,Athens,30602,Sanford Stadium,,33.9498,-83.3735,Georgia Bulldogs,Sports,College Football,18131270.0,4.0,GA,2025Q4,2025-11,Georgia,32.6415,-83.4426,5
+2025-11-16,Carolina Panthers at Atlanta Falcons,Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,Pro Football,13536150.0,3.0,GA,2025Q4,2025-11,Georgia,32.6415,-83.4426,5
+2025-11-22,Charlotte at Georgia,Georgia,Athens,30602,Sanford Stadium,,33.9498,-83.3735,Georgia Bulldogs,Sports,College Football,18131270.0,4.0,GA,2025Q4,2025-11,Georgia,32.6415,-83.4426,5
+2025-11-29,Georgia vs. Georgia Tech (Atlanta),Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,College Football,14045350.0,3.0,GA,2025Q4,2025-11,Georgia,32.6415,-83.4426,5
+2025-12-06,2025 SEC Football Championship (Atlanta),Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,TBD,Sports,College Football,14045350.0,3.0,GA,2025Q4,2025-12,Georgia,32.6415,-83.4426,5
+2025-12-07,Seattle Seahawks at Atlanta Falcons,Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,Pro Football,13536150.0,3.0,GA,2025Q4,2025-12,Georgia,32.6415,-83.4426,5
+2025-12-29,Los Angeles Rams at Atlanta Falcons ,Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,Pro Football,13536150.0,3.0,GA,2025Q4,2025-12,Georgia,32.6415,-83.4426,5
+2026-01-04,New Orleans Saints at Atlanta Falcons,Georgia,Atlanta,30313,Mercedes-Benz Stadium,,33.7554,-84.4008,Atlanta Falcons,Sports,Pro Football,13536150.0,3.0,GA,2026Q1,2026-01,Georgia,32.6415,-83.4426,5
+2025-08-23,Stanford at Hawai'i,HI,Honolulu,96822,Clarence T.C. Ching Athletics Complex,,21.3007,-157.817,Hawai'i,Sports,College Football,,,HI,2025Q3,2025-08,Hawaii,20.2927,-156.3737,7
+2025-09-27,Aloha Festivals (Parade/Ho‘olaule‘a),HI,Honolulu,96815,Citywide: Honolulu streets + venues,,33.466,-112.098,,Festival/Fair/Show,City/Culture Festival,25500000.0,5.0,HI,2025Q3,2025-09,Hawaii,20.2927,-156.3737,7
+2025-08-17,Iowa State Fair,IA,Des Moines,77068,Iowa State Fairgrounds (Des Moines  IA),,41.5945,-93.557,,Festival/Fair/Show,State/County Fair,176000000.0,5.0,IA,2025Q3,2025-08,Iowa,42.0751,-93.496,5
+2025-08-30,Albany at Iowa,IA,Iowa City,52240,Kinnick Stadium,,41.658,-91.5514,Iowa,Sports,College Football,13183815.0,3.0,IA,2025Q3,2025-08,Iowa,42.0751,-93.496,5
+2025-09-06,Iowa at Iowa State,IA,Ames,50011,Jack Trice Stadium,,42.014,-93.6358,Iowa State,Sports,College Football,19751720.0,4.0,IA,2025Q3,2025-09,Iowa,42.0751,-93.496,5
+2025-09-13,Massachusetts at Iowa,IA,Iowa City,52240,Kinnick Stadium,,41.658,-91.5514,Iowa,Sports,College Football,13183815.0,3.0,IA,2025Q3,2025-09,Iowa,42.0751,-93.496,5
+2025-09-27,Indiana at Iowa,IA,Iowa City,52240,Kinnick Stadium,,41.658,-91.5514,Iowa,Sports,College Football,13183815.0,3.0,IA,2025Q3,2025-09,Iowa,42.0751,-93.496,5
+2025-10-18,Penn State at Iowa,IA,Iowa City,52240,Kinnick Stadium,,41.658,-91.5514,Iowa,Sports,College Football,13183815.0,3.0,IA,2025Q4,2025-10,Iowa,42.0751,-93.496,5
+2025-10-25,Minnesota at Iowa,IA,Iowa City,52240,Kinnick Stadium,,41.658,-91.5514,Iowa,Sports,College Football,13183815.0,3.0,IA,2025Q4,2025-10,Iowa,42.0751,-93.496,5
+2025-11-08,Oregon at Iowa,IA,Iowa City,52240,Kinnick Stadium,,41.658,-91.5514,Iowa,Sports,College Football,13183815.0,3.0,IA,2025Q4,2025-11,Iowa,42.0751,-93.496,5
+2025-11-22,Michigan State at Iowa,IA,Iowa City,52240,Kinnick Stadium,,41.658,-91.5514,Iowa,Sports,College Football,13183815.0,3.0,IA,2025Q4,2025-11,Iowa,42.0751,-93.496,5
+2025-08-24,Western Idaho Fair,ID,Boise,83704,Expo Idaho (Boise  ID),,37.7749,-122.4194,,Festival/Fair/Show,Other,44000000.0,5.0,ID,2025Q3,2025-08,Idaho,44.3509,-114.613,5
+2025-07-06,NASCAR Cup Series at Chicago (Street),IL,Chicago,60612,Chicago Street Course,,41.8807,-87.6233,,Auto Racing,NASCAR,,,IL,2025Q3,2025-07,Illinois,40.0417,-89.1965,5
+2025-08-03,Lollapalooza,IL,Chicago,60601,Grant Park (Chicago  IL),,41.8722,-87.6188,,Festival/Fair/Show,Music Festival,119500000.0,5.0,IL,2025Q3,2025-08,Illinois,40.0417,-89.1965,5
+2025-08-29,Western Illinois at Illinois,IL,Champaign,61820,Memorial Stadium,,40.1017,-88.2351,Illinois,Sports,College Football,10290845.4,3.0,IL,2025Q3,2025-08,Illinois,40.0417,-89.1965,5
+2025-09-05,Western Illinois at Northwestern,IL,Evanston,60208,Martin Stadium,,42.0451,-87.6877,Northwestern,Sports,College Football,11216940.0,3.0,IL,2025Q3,2025-09,Illinois,40.0417,-89.1965,5
+2025-09-07,Taste of Chicago,IL,Chicago,77063,Grant Park & Downtown Streets (Chicago  IL),,47.186,-122.296,,Festival/Fair/Show,Food & Drink,358500000.0,5.0,IL,2025Q3,2025-09,Illinois,40.0417,-89.1965,5
+2025-09-07,NASCAR Cup Series at World Wide Technology Raceway,IL,Madison,62060,World Wide Technology Raceway,,38.6558,-90.1562,,Auto Racing,NASCAR,11742000.0,3.0,IL,2025Q3,2025-09,Illinois,40.0417,-89.1965,5
+2025-09-13,Oregon at Northwestern,IL,Evanston,60208,Martin Stadium,,42.0451,-87.6877,Northwestern,Sports,College Football,11216940.0,3.0,IL,2025Q3,2025-09,Illinois,40.0417,-89.1965,5
+2025-09-13,Western Michigan at Illinois,IL,Champaign,61820,Memorial Stadium,,40.1017,-88.2351,Illinois,Sports,College Football,10290845.4,3.0,IL,2025Q3,2025-09,Illinois,40.0417,-89.1965,5
+2025-09-14,Riot Fest,IL,Chicago,60601,Douglass Park (Chicago  IL),,21.3069,-157.8583,,Festival/Fair/Show,Other,40331250.0,5.0,IL,2025Q3,2025-09,Illinois,40.0417,-89.1965,5
+2025-09-27,UCLA at Northwestern,IL,Evanston,60208,Martin Stadium,,42.0451,-87.6877,Northwestern,Sports,College Football,11216940.0,3.0,IL,2025Q3,2025-09,Illinois,40.0417,-89.1965,5
+2025-09-27,USC at Illinois,IL,Champaign,61820,Memorial Stadium,,40.1017,-88.2351,Illinois,Sports,College Football,10290845.4,3.0,IL,2025Q3,2025-09,Illinois,40.0417,-89.1965,5
+2025-10-04,Louisiana-Monroe at Northwestern,IL,Evanston,60208,Martin Stadium,,42.0451,-87.6877,Northwestern,Sports,College Football,11216940.0,3.0,IL,2025Q4,2025-10,Illinois,40.0417,-89.1965,5
+2025-10-11,Ohio State at Illinois,IL,Champaign,61820,Memorial Stadium,,40.1017,-88.2351,Illinois,Sports,College Football,10290845.4,3.0,IL,2025Q4,2025-10,Illinois,40.0417,-89.1965,5
+2025-10-18,Purdue at Northwestern,IL,Evanston,60208,Martin Stadium,,42.0451,-87.6877,Northwestern,Sports,College Football,11216940.0,3.0,IL,2025Q4,2025-10,Illinois,40.0417,-89.1965,5
+2025-11-01,Rutgers at Illinois,IL,Champaign,61820,Memorial Stadium,,40.1017,-88.2351,Illinois,Sports,College Football,10290845.4,3.0,IL,2025Q4,2025-11,Illinois,40.0417,-89.1965,5
+2025-11-15,Michigan at Northwestern,IL,Evanston,60208,Martin Stadium,,42.0451,-87.6877,Northwestern,Sports,College Football,11216940.0,3.0,IL,2025Q4,2025-11,Illinois,40.0417,-89.1965,5
+2025-11-15,Maryland at Illinois,IL,Champaign,61820,Memorial Stadium,,40.1017,-88.2351,Illinois,Sports,College Football,10290845.4,3.0,IL,2025Q4,2025-11,Illinois,40.0417,-89.1965,5
+2025-11-22,Minnesota at Northwestern,IL,Chicago,60613,Wrigley Field,,41.9484,-87.6553,Northwestern,Sports,College Football,17071389.0,4.0,IL,2025Q4,2025-11,Illinois,40.0417,-89.1965,5
+2025-11-29,Northwestern at Illinois,IL,Champaign,61820,Memorial Stadium,,40.1017,-88.2351,Illinois,Sports,College Football,10290845.4,3.0,IL,2025Q4,2025-11,Illinois,40.0417,-89.1965,5
+2025-09-08,Minnesota Vikings at Chicago Bears ,Illinois,Chicago,60605,Soldier Field,,41.8623,-87.6167,Chicago Bears,Sports,Pro Football,13699740.0,3.0,IL,2025Q3,2025-09,Illinois,40.0417,-89.1965,5
+2025-09-21,Dallas Cowboys at Chicago Bears,Illinois,Chicago,60605,Soldier Field,,41.8623,-87.6167,Chicago Bears,Sports,Pro Football,13699740.0,3.0,IL,2025Q3,2025-09,Illinois,40.0417,-89.1965,5
+2025-10-19,New Orleans Saints at Chicago Bears,Illinois,Chicago,60605,Soldier Field,,41.8623,-87.6167,Chicago Bears,Sports,Pro Football,13699740.0,3.0,IL,2025Q4,2025-10,Illinois,40.0417,-89.1965,5
+2025-11-05,PACK EXPO International,Illinois,"Chicago, IL",NA000,McCormick Place,,41.8512,-87.6169,,Convention,Packaging/Processing,23737125.0,5.0,IL,2025Q4,2025-11,Illinois,40.0417,-89.1965,5
+2025-11-09,New York Giants at Chicago Bears,Illinois,Chicago,60605,Soldier Field,,41.8623,-87.6167,Chicago Bears,Sports,Pro Football,13699740.0,3.0,IL,2025Q4,2025-11,Illinois,40.0417,-89.1965,5
+2025-11-23,Pittsburgh Steelers at Chicago Bears,Illinois,Chicago,60605,Soldier Field,,41.8623,-87.6167,Chicago Bears,Sports,Pro Football,13699740.0,3.0,IL,2025Q4,2025-11,Illinois,40.0417,-89.1965,5
+2025-12-05,RSNA Annual Meeting,Illinois,"Chicago, IL",NA000,McCormick Place,,41.8512,-87.6169,,Convention,Medical/Radiology,30720000.0,5.0,IL,2025Q4,2025-12,Illinois,40.0417,-89.1965,5
+2025-12-14,Cleveland Browns at Chicago Bears,Illinois,Chicago,60605,Soldier Field,,41.8623,-87.6167,Chicago Bears,Sports,Pro Football,13699740.0,3.0,IL,2025Q4,2025-12,Illinois,40.0417,-89.1965,5
+2025-12-20,Green Bay Packers at Chicago Bears,Illinois,Chicago,60605,Soldier Field,,41.8623,-87.6167,Chicago Bears,Sports,Pro Football,13699740.0,3.0,IL,2025Q4,2025-12,Illinois,40.0417,-89.1965,5
+2026-01-03,Detroit Lions at Chicago Bears,Illinois,Chicago,60605,Soldier Field,,41.8623,-87.6167,Chicago Bears,Sports,Pro Football,13699740.0,3.0,IL,2026Q1,2026-01,Illinois,40.0417,-89.1965,5
+2025-07-27,NASCAR Cup Series at Indianapolis,IN,Speedway,46222,Indianapolis Motor Speedway,,39.7983,-86.233,,Auto Racing,NASCAR,75365250.0,5.0,IN,2025Q3,2025-07,Indiana,39.8942,-86.2816,5
+2025-08-30,Ball State at Purdue,IN,West Lafayette,47906,Ross-Ade Stadium,,40.434,-86.916,Purdue,Sports,College Football,10421622.42,3.0,IN,2025Q3,2025-08,Indiana,39.8942,-86.2816,5
+2025-08-30,Old Dominion at Indiana,IN,Bloomington,47408,Memorial Stadium,,39.1809,-86.5257,Indiana,Sports,College Football,8926422.12,2.0,IN,2025Q3,2025-08,Indiana,39.8942,-86.2816,5
+2025-09-06,Southern Illinois at Purdue,IN,West Lafayette,47906,Ross-Ade Stadium,,40.434,-86.916,Purdue,Sports,College Football,10421622.42,3.0,IN,2025Q3,2025-09,Indiana,39.8942,-86.2816,5
+2025-09-06,Kennesaw State at Indiana,IN,Bloomington,47408,Memorial Stadium,,39.1809,-86.5257,Indiana,Sports,College Football,8926422.12,2.0,IN,2025Q3,2025-09,Indiana,39.8942,-86.2816,5
+2025-09-12,Indiana State at Indiana,IN,Bloomington,47408,Memorial Stadium,,39.1809,-86.5257,Indiana,Sports,College Football,8926422.12,2.0,IN,2025Q3,2025-09,Indiana,39.8942,-86.2816,5
+2025-09-13,USC at Purdue,IN,West Lafayette,47906,Ross-Ade Stadium,,40.434,-86.916,Purdue,Sports,College Football,10421622.42,3.0,IN,2025Q3,2025-09,Indiana,39.8942,-86.2816,5
+2025-09-20,Purdue at Notre Dame,IN,Notre Dame,46556,Notre Dame Stadium,,41.6986,-86.2353,Notre Dame,Sports,College Football,15381752.1,4.0,IN,2025Q3,2025-09,Indiana,39.8942,-86.2816,5
+2025-09-20,Illinois at Indiana,IN,Bloomington,47408,Memorial Stadium,,39.1809,-86.5257,Indiana,Sports,College Football,8926422.12,2.0,IN,2025Q3,2025-09,Indiana,39.8942,-86.2816,5
+2025-10-04,Illinois at Purdue,IN,West Lafayette,47906,Ross-Ade Stadium,,40.434,-86.916,Purdue,Sports,College Football,10421622.42,3.0,IN,2025Q4,2025-10,Indiana,39.8942,-86.2816,5
+2025-10-11,NC State at Notre Dame,IN,Notre Dame,46556,Notre Dame Stadium,,41.6986,-86.2353,Notre Dame,Sports,College Football,14017932.5,3.0,IN,2025Q4,2025-10,Indiana,39.8942,-86.2816,5
+2025-10-18,USC at Notre Dame,IN,Notre Dame,46556,Notre Dame Stadium,,41.6986,-86.2353,Notre Dame,Sports,College Football,15381752.1,4.0,IN,2025Q4,2025-10,Indiana,39.8942,-86.2816,5
+2025-10-18,Michigan State at Indiana,IN,Bloomington,47408,Memorial Stadium,,39.1809,-86.5257,Indiana,Sports,College Football,8926422.12,2.0,IN,2025Q4,2025-10,Indiana,39.8942,-86.2816,5
+2025-10-25,Rutgers at Purdue,IN,West Lafayette,47906,Ross-Ade Stadium,,40.434,-86.916,Purdue,Sports,College Football,10421622.42,3.0,IN,2025Q4,2025-10,Indiana,39.8942,-86.2816,5
+2025-10-25,UCLA at Indiana,IN,Bloomington,47408,Memorial Stadium,,39.1809,-86.5257,Indiana,Sports,College Football,8926422.12,2.0,IN,2025Q4,2025-10,Indiana,39.8942,-86.2816,5
+2025-11-08,Ohio State at Purdue,IN,West Lafayette,47906,Ross-Ade Stadium,,40.434,-86.916,Purdue,Sports,College Football,10421622.42,3.0,IN,2025Q4,2025-11,Indiana,39.8942,-86.2816,5
+2025-11-15,Wisconsin at Indiana,IN,Bloomington,47408,Memorial Stadium,,39.1809,-86.5257,Indiana,Sports,College Football,8926422.12,2.0,IN,2025Q4,2025-11,Indiana,39.8942,-86.2816,5
+2025-11-22,Syracuse at Notre Dame,IN,Notre Dame,46556,Notre Dame Stadium,,41.6986,-86.2353,Notre Dame,Sports,College Football,14017932.5,3.0,IN,2025Q4,2025-11,Indiana,39.8942,-86.2816,5
+2025-11-28,Indiana at Purdue,IN,West Lafayette,47906,Ross-Ade Stadium,,40.434,-86.916,Purdue,Sports,College Football,10421622.42,3.0,IN,2025Q4,2025-11,Indiana,39.8942,-86.2816,5
+2025-12-06, vs TBD,IN,Indianapolis,46225,Lucas Oil Stadium,,39.7601,-86.1639,,Sports,College Football,12964500.0,3.0,IN,2025Q4,2025-12,Indiana,39.8942,-86.2816,5
+2025-09-07,Miami Dolphins at Indianapolis Colts,Indiana,Indianapolis,46225,Lucas Oil Stadium,,39.7601,-86.1639,Indianapolis Colts,Sports,Pro Football,12964500.0,3.0,IN,2025Q3,2025-09,Indiana,39.8942,-86.2816,5
+2025-09-13,Texas A&M at Notre Dame,Indiana,South Bend,46556,Notre Dame Stadium,,41.6986,-86.2353,Notre Dame Fighting Irish,Sports,College Football,12755460.0,3.0,IN,2025Q3,2025-09,Indiana,39.8942,-86.2816,5
+2025-09-14,Denver Broncos at Indianapolis Colts,Indiana,Indianapolis,46225,Lucas Oil Stadium,,39.7601,-86.1639,Indianapolis Colts,Sports,Pro Football,12964500.0,3.0,IN,2025Q3,2025-09,Indiana,39.8942,-86.2816,5
+2025-10-05,Las Vegas Raiders at Indianapolis Colts,Indiana,Indianapolis,46225,Lucas Oil Stadium,,39.7601,-86.1639,Indianapolis Colts,Sports,Pro Football,12964500.0,3.0,IN,2025Q4,2025-10,Indiana,39.8942,-86.2816,5
+2025-10-12,Arizona Cardinals at Indianapolis Colts,Indiana,Indianapolis,46225,Lucas Oil Stadium,,39.7601,-86.1639,Indianapolis Colts,Sports,Pro Football,12964500.0,3.0,IN,2025Q4,2025-10,Indiana,39.8942,-86.2816,5
+2025-10-26,Tennessee Titans at Indianapolis Colts,Indiana,Indianapolis,46225,Lucas Oil Stadium,,39.7601,-86.1639,Indianapolis Colts,Sports,Pro Football,12964500.0,3.0,IN,2025Q4,2025-10,Indiana,39.8942,-86.2816,5
+2025-11-30,Houston Texans at Indianapolis Colts,Indiana,Indianapolis,46225,Lucas Oil Stadium,,39.7601,-86.1639,Indianapolis Colts,Sports,Pro Football,12964500.0,3.0,IN,2025Q4,2025-11,Indiana,39.8942,-86.2816,5
+2025-12-22,San Francisco 49ers at Indianapolis Colts ,Indiana,Indianapolis,46225,Lucas Oil Stadium,,39.7601,-86.1639,Indianapolis Colts,Sports,Pro Football,12964500.0,3.0,IN,2025Q4,2025-12,Indiana,39.8942,-86.2816,5
+2025-12-28,Jacksonville Jaguars at Indianapolis Colts,Indiana,Indianapolis,46225,Lucas Oil Stadium,,39.7601,-86.1639,Indianapolis Colts,Sports,Pro Football,12964500.0,3.0,IN,2025Q4,2025-12,Indiana,39.8942,-86.2816,5
+2025-08-30,Toledo at Kentucky,Kentucky,Lexington,40506,Kroger Field,,38.022,-84.5058,Kentucky Wildcats,Sports,College Football,13976320.0,3.0,KY,2025Q3,2025-08,Kentucky,37.5347,-85.3021,5
+2025-09-06,Ole Miss at Kentucky,Kentucky,Lexington,40506,Kroger Field,,38.022,-84.5058,Kentucky Wildcats,Sports,College Football,13976320.0,3.0,KY,2025Q3,2025-09,Kentucky,37.5347,-85.3021,5
+2025-09-13,Eastern Michigan at Kentucky,Kentucky,Lexington,40506,Kroger Field,,38.022,-84.5058,Kentucky Wildcats,Sports,College Football,13976320.0,3.0,KY,2025Q3,2025-09,Kentucky,37.5347,-85.3021,5
+2025-10-18,Texas at Kentucky,Kentucky,Lexington,40506,Kroger Field,,38.022,-84.5058,Kentucky Wildcats,Sports,College Football,13976320.0,3.0,KY,2025Q4,2025-10,Kentucky,37.5347,-85.3021,5
+2025-10-25,Tennessee at Kentucky,Kentucky,Lexington,40506,Kroger Field,,38.022,-84.5058,Kentucky Wildcats,Sports,College Football,13976320.0,3.0,KY,2025Q4,2025-10,Kentucky,37.5347,-85.3021,5
+2025-11-08,Florida at Kentucky,Kentucky,Lexington,40506,Kroger Field,,38.022,-84.5058,Kentucky Wildcats,Sports,College Football,13976320.0,3.0,KY,2025Q4,2025-11,Kentucky,37.5347,-85.3021,5
+2025-11-15,Tennessee Tech at Kentucky,Kentucky,Lexington,40506,Kroger Field,,38.022,-84.5058,Kentucky Wildcats,Sports,College Football,13976320.0,3.0,KY,2025Q4,2025-11,Kentucky,37.5347,-85.3021,5
+2025-11-29,Kentucky at Louisville,Kentucky,Louisville,40208,L&N Federal Credit Union Stadium,,38.206,-85.7585,Louisville Cardinals,Sports,College Football,,,KY,2025Q4,2025-11,Kentucky,37.5347,-85.3021,5
+2025-05-11,NASCAR Cup Series at Kansas,KS,Kansas City,66111,Kansas Speedway,,39.116,-94.8303,,Auto Racing,NASCAR,10512000.0,3.0,KS,2025Q2,2025-05,Kansas,38.4937,-98.3804,5
+2025-09-14,Kansas State Fair,KS,Hutchinson,67501,Kansas State Fairgrounds (Hutchinson  KS),,38.0655,-97.9286,,Festival/Fair/Show,State/County Fair,52800000.0,5.0,KS,2025Q3,2025-09,Kansas,38.4937,-98.3804,5
+2025-09-28,NASCAR Cup Series at Kansas,KS,Kansas City,66111,Kansas Speedway,,39.116,-94.8303,,Auto Racing,NASCAR,10512000.0,3.0,KS,2025Q3,2025-09,Kansas,38.4937,-98.3804,5
+2025-08-30,Eastern Kentucky at Louisville,KY,Louisville,40209,L&N Federal Credit Union Stadium,,38.2068,-85.7583,Louisville,Sports,College Football,21766400.0,5.0,KY,2025Q3,2025-08,Kentucky,37.5347,-85.3021,5
+2025-09-05,James Madison at Louisville,KY,Louisville,40209,L&N Federal Credit Union Stadium,,38.2068,-85.7583,Louisville,Sports,College Football,21766400.0,5.0,KY,2025Q3,2025-09,Kentucky,37.5347,-85.3021,5
+2025-09-20,Bowling Green at Louisville,KY,Louisville,40209,L&N Federal Credit Union Stadium,,38.2068,-85.7583,Louisville,Sports,College Football,21766400.0,5.0,KY,2025Q3,2025-09,Kentucky,37.5347,-85.3021,5
+2025-10-04,Virginia at Louisville,KY,Louisville,40209,L&N Federal Credit Union Stadium,,38.2068,-85.7583,Louisville,Sports,College Football,21766400.0,5.0,KY,2025Q4,2025-10,Kentucky,37.5347,-85.3021,5
+2025-10-25,Boston College at Louisville,KY,Louisville,40209,L&N Federal Credit Union Stadium,,38.2068,-85.7583,Louisville,Sports,College Football,21766400.0,5.0,KY,2025Q4,2025-10,Kentucky,37.5347,-85.3021,5
+2025-11-08,California at Louisville,KY,Louisville,40209,L&N Federal Credit Union Stadium,,38.2068,-85.7583,Louisville,Sports,College Football,21766400.0,5.0,KY,2025Q4,2025-11,Kentucky,37.5347,-85.3021,5
+2025-11-14,Clemson at Louisville,KY,Louisville,40209,L&N Federal Credit Union Stadium,,38.2068,-85.7583,Louisville,Sports,College Football,21766400.0,5.0,KY,2025Q4,2025-11,Kentucky,37.5347,-85.3021,5
+2025-11-29,Kentucky at Louisville,KY,Louisville,40209,L&N Federal Credit Union Stadium,,38.2068,-85.7583,Louisville,Sports,College Football,21766400.0,5.0,KY,2025Q4,2025-11,Kentucky,37.5347,-85.3021,5
+2025-08-30,Northwestern at Tulane,LA,New Orleans,70118,Yulman Stadium,,29.9406,-90.1218,Tulane,Sports,College Football,10258050.0,3.0,LA,2025Q3,2025-08,Louisiana,31.0689,-91.9968,5
+2025-09-13,Duke at Tulane,LA,New Orleans,70118,Yulman Stadium,,29.9406,-90.1218,Tulane,Sports,College Football,10258050.0,3.0,LA,2025Q3,2025-09,Louisiana,31.0689,-91.9968,5
+2025-11-09,Louisiana State Fair,LA,Shreveport,NA000,Louisiana State Fairgrounds (Shreveport  LA),,32.476,-93.757,,Festival/Fair/Show,State/County Fair,70400000.0,5.0,LA,2025Q4,2025-11,Louisiana,31.0689,-91.9968,5
+2025-09-06,Louisiana Tech at LSU,Louisiana,Baton Rouge,70802,Tiger Stadium,,30.412,-91.1838,LSU Tigers,Sports,College Football,18642010.0,4.0,LA,2025Q3,2025-09,Louisiana,31.0689,-91.9968,5
+2025-09-07,Arizona Cardinals at New Orleans Saints,Louisiana,New Orleans,70112,Caesars Superdome,,29.9509,-90.0815,New Orleans Saints,Sports,Pro Football,19008457.2,4.0,LA,2025Q3,2025-09,Louisiana,31.0689,-91.9968,5
+2025-09-13,Florida at LSU,Louisiana,Baton Rouge,70802,Tiger Stadium,,30.412,-91.1838,LSU Tigers,Sports,College Football,18642010.0,4.0,LA,2025Q3,2025-09,Louisiana,31.0689,-91.9968,5
+2025-09-14,San Francisco 49ers at New Orleans Saints,Louisiana,New Orleans,70112,Caesars Superdome,,29.9509,-90.0815,New Orleans Saints,Sports,Pro Football,19008457.2,4.0,LA,2025Q3,2025-09,Louisiana,31.0689,-91.9968,5
+2025-09-20,Southeastern Louisiana at LSU,Louisiana,Baton Rouge,70802,Tiger Stadium,,30.412,-91.1838,LSU Tigers,Sports,College Football,18642010.0,4.0,LA,2025Q3,2025-09,Louisiana,31.0689,-91.9968,5
+2025-10-05,New York Giants at New Orleans Saints,Louisiana,New Orleans,70112,Caesars Superdome,,29.9509,-90.0815,New Orleans Saints,Sports,Pro Football,19008457.2,4.0,LA,2025Q4,2025-10,Louisiana,31.0689,-91.9968,5
+2025-10-11,South Carolina at LSU,Louisiana,Baton Rouge,70802,Tiger Stadium,,30.412,-91.1838,LSU Tigers,Sports,College Football,18642010.0,4.0,LA,2025Q4,2025-10,Louisiana,31.0689,-91.9968,5
+2025-10-12,New England Patriots at New Orleans Saints,Louisiana,New Orleans,70112,Caesars Superdome,,29.9509,-90.0815,New Orleans Saints,Sports,Pro Football,19008457.2,4.0,LA,2025Q4,2025-10,Louisiana,31.0689,-91.9968,5
+2025-10-25,Texas A&M at LSU,Louisiana,Baton Rouge,70802,Tiger Stadium,,30.412,-91.1838,LSU Tigers,Sports,College Football,18642010.0,4.0,LA,2025Q4,2025-10,Louisiana,31.0689,-91.9968,5
+2025-10-26,Tampa Bay Buccaneers at New Orleans Saints,Louisiana,New Orleans,70112,Caesars Superdome,,29.9509,-90.0815,New Orleans Saints,Sports,Pro Football,19008457.2,4.0,LA,2025Q4,2025-10,Louisiana,31.0689,-91.9968,5
+2025-10-30,Powered International,Louisiana,"New Orleans, LA",NA000,Ernest N. Morial Convention Center,,29.9405,-90.0647,,Convention,Energy/Utilities,3400000.0,1.0,LA,2025Q4,2025-10,Louisiana,31.0689,-91.9968,5
+2025-11-15,Arkansas at LSU,Louisiana,Baton Rouge,70802,Tiger Stadium,,30.412,-91.1838,LSU Tigers,Sports,College Football,18642010.0,4.0,LA,2025Q4,2025-11,Louisiana,31.0689,-91.9968,5
+2025-11-22,Western Kentucky at LSU,Louisiana,Baton Rouge,70802,Tiger Stadium,,30.412,-91.1838,LSU Tigers,Sports,College Football,18642010.0,4.0,LA,2025Q4,2025-11,Louisiana,31.0689,-91.9968,5
+2025-11-23,Atlanta Falcons at New Orleans Saints,Louisiana,New Orleans,70112,Caesars Superdome,,29.9509,-90.0815,New Orleans Saints,Sports,Pro Football,19008457.2,4.0,LA,2025Q4,2025-11,Louisiana,31.0689,-91.9968,5
+2025-12-14,Carolina Panthers at New Orleans Saints,Louisiana,New Orleans,70112,Caesars Superdome,,29.9509,-90.0815,New Orleans Saints,Sports,Pro Football,19008457.2,4.0,LA,2025Q4,2025-12,Louisiana,31.0689,-91.9968,5
+2025-12-21,New York Jets at New Orleans Saints,Louisiana,New Orleans,70112,Caesars Superdome,,29.9509,-90.0815,New Orleans Saints,Sports,Pro Football,19008457.2,4.0,LA,2025Q4,2025-12,Louisiana,31.0689,-91.9968,5
+2025-08-30,Fordham at Boston College,MA,Chestnut Hill,02467,Alumni Stadium,,42.3355,-71.1665,Boston College,Sports,College Football,10023625.0,3.0,MA,2025Q3,2025-08,Massachusetts,42.2596,-71.8083,6
+2025-09-27,California at Boston College,MA,Chestnut Hill,02467,Alumni Stadium,,42.3355,-71.1665,Boston College,Sports,College Football,10023625.0,3.0,MA,2025Q3,2025-09,Massachusetts,42.2596,-71.8083,6
+2025-09-28,The Big E (Eastern States Exposition),MA,West Springfield,77057,Eastern States Exposition Grounds (West Springfield  MA),,41.882,-87.619,,Festival/Fair/Show,Other,281600000.0,5.0,MA,2025Q3,2025-09,Massachusetts,42.2596,-71.8083,6
+2025-10-11,Clemson at Boston College,MA,Chestnut Hill,02467,Alumni Stadium,,42.3355,-71.1665,Boston College,Sports,College Football,10023625.0,3.0,MA,2025Q4,2025-10,Massachusetts,42.2596,-71.8083,6
+2025-10-18,UConn at Boston College,MA,Chestnut Hill,02467,Alumni Stadium,,42.3355,-71.1665,Boston College,Sports,College Football,10023625.0,3.0,MA,2025Q4,2025-10,Massachusetts,42.2596,-71.8083,6
+2025-10-31,Salem Haunted Happenings,MA,Salem,19700,Citywide: Salem streets  museums  and venues,,37.7749,-122.4194,,Festival/Fair/Show,City/Culture Festival,114500000.0,5.0,MA,2025Q4,2025-10,Massachusetts,42.2596,-71.8083,6
+2025-11-01,Notre Dame at Boston College,MA,Chestnut Hill,02467,Alumni Stadium,,42.3355,-71.1665,Boston College,Sports,College Football,10023625.0,3.0,MA,2025Q4,2025-11,Massachusetts,42.2596,-71.8083,6
+2025-11-08,SMU at Boston College,MA,Chestnut Hill,02467,Alumni Stadium,,42.3355,-71.1665,Boston College,Sports,College Football,10023625.0,3.0,MA,2025Q4,2025-11,Massachusetts,42.2596,-71.8083,6
+2025-11-15,Georgia Tech at Boston College,MA,Chestnut Hill,02467,Alumni Stadium,,42.3355,-71.1665,Boston College,Sports,College Football,10023625.0,3.0,MA,2025Q4,2025-11,Massachusetts,42.2596,-71.8083,6
+2025-09-07,New York Giants at Washington Commanders,Maryland,Landover,20785,FedExField,,38.9077,-76.8645,Washington Commanders,Sports,Pro Football,14022000.0,3.0,MD,2025Q3,2025-09,Maryland,39.055,-76.7909,7
+2025-09-14,Cleveland Browns at Baltimore Ravens,Maryland,Baltimore,21230,M&T Bank Stadium,,39.278,-76.6228,Baltimore Ravens,Sports,Pro Football,11219974.08,3.0,MD,2025Q3,2025-09,Maryland,39.055,-76.7909,7
+2025-09-21,Las Vegas Raiders at Washington Commanders,Maryland,Landover,20785,FedExField,,38.9077,-76.8645,Washington Commanders,Sports,Pro Football,14022000.0,3.0,MD,2025Q3,2025-09,Maryland,39.055,-76.7909,7
+2025-09-22,Detroit Lions at Baltimore Ravens,Maryland,Baltimore,21230,M&T Bank Stadium,,39.278,-76.6228,Baltimore Ravens,Sports,Pro Football,11219974.08,3.0,MD,2025Q3,2025-09,Maryland,39.055,-76.7909,7
+2025-10-05,Houston Texans at Baltimore Ravens,Maryland,Baltimore,21230,M&T Bank Stadium,,39.278,-76.6228,Baltimore Ravens,Sports,Pro Football,11219974.08,3.0,MD,2025Q4,2025-10,Maryland,39.055,-76.7909,7
+2025-10-12,Los Angeles Rams at Baltimore Ravens,Maryland,Baltimore,21230,M&T Bank Stadium,,39.278,-76.6228,Baltimore Ravens,Sports,Pro Football,11219974.08,3.0,MD,2025Q4,2025-10,Maryland,39.055,-76.7909,7
+2025-10-13,Chicago Bears at Washington Commanders ,Maryland,Landover,20785,FedExField,,38.9077,-76.8645,Washington Commanders,Sports,Pro Football,14022000.0,3.0,MD,2025Q4,2025-10,Maryland,39.055,-76.7909,7
+2025-10-26,Chicago Bears at Baltimore Ravens,Maryland,Baltimore,21230,M&T Bank Stadium,,39.278,-76.6228,Baltimore Ravens,Sports,Pro Football,11219974.08,3.0,MD,2025Q4,2025-10,Maryland,39.055,-76.7909,7
+2025-11-02,Seattle Seahawks at Washington Commanders,Maryland,Landover,20785,FedExField,,38.9077,-76.8645,Washington Commanders,Sports,Pro Football,14022000.0,3.0,MD,2025Q4,2025-11,Maryland,39.055,-76.7909,7
+2025-11-09,Detroit Lions at Washington Commanders,Maryland,Landover,20785,FedExField,,38.9077,-76.8645,Washington Commanders,Sports,Pro Football,14022000.0,3.0,MD,2025Q4,2025-11,Maryland,39.055,-76.7909,7
+2025-11-23,New York Jets at Baltimore Ravens,Maryland,Baltimore,21230,M&T Bank Stadium,,39.278,-76.6228,Baltimore Ravens,Sports,Pro Football,11219974.08,3.0,MD,2025Q4,2025-11,Maryland,39.055,-76.7909,7
+2025-11-27,Cincinnati Bengals at Baltimore Ravens (Thanksgiving),Maryland,Baltimore,21230,M&T Bank Stadium,,39.278,-76.6228,Baltimore Ravens,Sports,Pro Football,11219974.08,3.0,MD,2025Q4,2025-11,Maryland,39.055,-76.7909,7
+2025-11-30,Denver Broncos at Washington Commanders,Maryland,Landover,20785,FedExField,,38.9077,-76.8645,Washington Commanders,Sports,Pro Football,14022000.0,3.0,MD,2025Q4,2025-11,Maryland,39.055,-76.7909,7
+2025-12-07,Pittsburgh Steelers at Baltimore Ravens,Maryland,Baltimore,21230,M&T Bank Stadium,,39.278,-76.6228,Baltimore Ravens,Sports,Pro Football,11219974.08,3.0,MD,2025Q4,2025-12,Maryland,39.055,-76.7909,7
+2025-12-20,Philadelphia Eagles at Washington Commanders,Maryland,Landover,20785,FedExField,,38.9077,-76.8645,Washington Commanders,Sports,Pro Football,14022000.0,3.0,MD,2025Q4,2025-12,Maryland,39.055,-76.7909,7
+2025-12-21,New England Patriots at Baltimore Ravens,Maryland,Baltimore,21230,M&T Bank Stadium,,39.278,-76.6228,Baltimore Ravens,Sports,Pro Football,11219974.08,3.0,MD,2025Q4,2025-12,Maryland,39.055,-76.7909,7
+2025-12-25,Dallas Cowboys at Washington Commanders (Christmas),Maryland,Landover,20785,FedExField,,38.9077,-76.8645,Washington Commanders,Sports,Pro Football,14022000.0,3.0,MD,2025Q4,2025-12,Maryland,39.055,-76.7909,7
+2025-09-07,Las Vegas Raiders at New England Patriots,Massachusetts,Foxboro,02035,Gillette Stadium,,42.0909,-71.2643,New England Patriots,Sports,Pro Football,11610997.5,3.0,MA,2025Q3,2025-09,Massachusetts,42.2596,-71.8083,6
+2025-09-21,Pittsburgh Steelers at New England Patriots,Massachusetts,Foxboro,02035,Gillette Stadium,,42.0909,-71.2643,New England Patriots,Sports,Pro Football,11610997.5,3.0,MA,2025Q3,2025-09,Massachusetts,42.2596,-71.8083,6
+2025-09-28,Carolina Panthers at New England Patriots,Massachusetts,Foxboro,02035,Gillette Stadium,,42.0909,-71.2643,New England Patriots,Sports,Pro Football,11610997.5,3.0,MA,2025Q3,2025-09,Massachusetts,42.2596,-71.8083,6
+2025-10-26,Cleveland Browns at New England Patriots,Massachusetts,Foxboro,02035,Gillette Stadium,,42.0909,-71.2643,New England Patriots,Sports,Pro Football,11610997.5,3.0,MA,2025Q4,2025-10,Massachusetts,42.2596,-71.8083,6
+2025-11-02,Atlanta Falcons at New England Patriots,Massachusetts,Foxboro,02035,Gillette Stadium,,42.0909,-71.2643,New England Patriots,Sports,Pro Football,11610997.5,3.0,MA,2025Q4,2025-11,Massachusetts,42.2596,-71.8083,6
+2025-11-13,New York Jets at New England Patriots,Massachusetts,Foxboro,02035,Gillette Stadium,,42.0909,-71.2643,New England Patriots,Sports,Pro Football,11610997.5,3.0,MA,2025Q4,2025-11,Massachusetts,42.2596,-71.8083,6
+2025-12-01,New York Giants at New England Patriots ,Massachusetts,Foxboro,02035,Gillette Stadium,,42.0909,-71.2643,New England Patriots,Sports,Pro Football,11610997.5,3.0,MA,2025Q4,2025-12,Massachusetts,42.2596,-71.8083,6
+2025-12-14,Buffalo Bills at New England Patriots,Massachusetts,Foxboro,02035,Gillette Stadium,,42.0909,-71.2643,New England Patriots,Sports,Pro Football,11610997.5,3.0,MA,2025Q4,2025-12,Massachusetts,42.2596,-71.8083,6
+2026-01-03,Miami Dolphins at New England Patriots,Massachusetts,Foxboro,02035,Gillette Stadium,,42.0909,-71.2643,New England Patriots,Sports,Pro Football,11610997.5,3.0,MA,2026Q1,2026-01,Massachusetts,42.2596,-71.8083,6
+2025-08-30,Florida Atlantic at Maryland,MD,College Park,20742,SECU Stadium,,38.9907,-76.9496,Maryland,Sports,College Football,13300163.5,3.0,MD,2025Q3,2025-08,Maryland,39.055,-76.7909,7
+2025-09-05,Northern Illinois at Maryland,MD,College Park,20742,SECU Stadium,,38.9907,-76.9496,Maryland,Sports,College Football,13300163.5,3.0,MD,2025Q3,2025-09,Maryland,39.055,-76.7909,7
+2025-09-07,Maryland State Fair,MD,Timonium,21093,Maryland State Fairgrounds (Timonium  MD),,44.4097,-103.509,,Festival/Fair/Show,State/County Fair,88000000.0,5.0,MD,2025Q3,2025-09,Maryland,39.055,-76.7909,7
+2025-09-13,Towson at Maryland,MD,College Park,20742,SECU Stadium,,38.9907,-76.9496,Maryland,Sports,College Football,13300163.5,3.0,MD,2025Q3,2025-09,Maryland,39.055,-76.7909,7
+2025-10-04,Washington at Maryland,MD,College Park,20742,SECU Stadium,,38.9907,-76.9496,Maryland,Sports,College Football,13300163.5,3.0,MD,2025Q4,2025-10,Maryland,39.055,-76.7909,7
+2025-10-11,Nebraska at Maryland,MD,College Park,20742,SECU Stadium,,38.9907,-76.9496,Maryland,Sports,College Football,13300163.5,3.0,MD,2025Q4,2025-10,Maryland,39.055,-76.7909,7
+2025-11-01,Indiana at Maryland,MD,College Park,20742,SECU Stadium,,38.9907,-76.9496,Maryland,Sports,College Football,13300163.5,3.0,MD,2025Q4,2025-11,Maryland,39.055,-76.7909,7
+2025-11-22,Michigan at Maryland,MD,College Park,20742,SECU Stadium,,38.9907,-76.9496,Maryland,Sports,College Football,13300163.5,3.0,MD,2025Q4,2025-11,Maryland,39.055,-76.7909,7
+2025-06-08,NASCAR Cup Series at Michigan,MI,Brooklyn,49230,Michigan International Speedway,,42.646,-84.2417,,Auto Racing,NASCAR,18062500.0,4.0,MI,2025Q2,2025-06,Michigan,44.3467,-85.4102,5
+2025-08-29,Western Michigan at Michigan State,MI,East Lansing,48824,Spartan Stadium,,42.7286,-84.4849,Michigan State,Sports,College Football,14279451.9,3.0,MI,2025Q3,2025-08,Michigan,44.3467,-85.4102,5
+2025-08-30,New Mexico at Michigan,MI,Ann Arbor,48104,Michigan Stadium,,42.2659,-83.7487,Michigan,Sports,College Football,22716723.12,5.0,MI,2025Q3,2025-08,Michigan,44.3467,-85.4102,5
+2025-09-06,Boston College at Michigan State,MI,East Lansing,48824,Spartan Stadium,,42.7286,-84.4849,Michigan State,Sports,College Football,14279451.9,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-06,Boston College at Michigan State,MI,East Lansing,48824,Spartan Stadium,,42.7287,-84.484,Michigan State,Sports,College Football,14252989.08,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-13,Central Michigan at Michigan,MI,Ann Arbor,48104,Michigan Stadium,,42.2659,-83.7487,Michigan,Sports,College Football,22716723.12,5.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-13,Youngstown State at Michigan State,MI,East Lansing,48824,Spartan Stadium,,42.7286,-84.4849,Michigan State,Sports,College Football,14279451.9,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-27,Michigan at Michigan State,MI,East Lansing,48824,Spartan Stadium,,42.7286,-84.4849,Michigan State,Sports,College Football,14279451.9,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-28,ArtPrize,MI,Grand Rapids,49503,Downtown Grand Rapids  multiple venues/galleries,,42.9634,-85.6681,,Festival/Fair/Show,Film/Arts Festival,129500000.0,5.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-10-04,Wisconsin at Michigan,MI,Ann Arbor,48104,Michigan Stadium,,42.2659,-83.7487,Michigan,Sports,College Football,22716723.12,5.0,MI,2025Q4,2025-10,Michigan,44.3467,-85.4102,5
+2025-10-11,UCLA at Michigan State,MI,East Lansing,48824,Spartan Stadium,,42.7286,-84.4849,Michigan State,Sports,College Football,14279451.9,3.0,MI,2025Q4,2025-10,Michigan,44.3467,-85.4102,5
+2025-10-18,Washington at Michigan,MI,Ann Arbor,48104,Michigan Stadium,,42.2659,-83.7487,Michigan,Sports,College Football,22716723.12,5.0,MI,2025Q4,2025-10,Michigan,44.3467,-85.4102,5
+2025-10-25,Michigan at Michigan State,MI,East Lansing,48824,Spartan Stadium,,42.7286,-84.4849,Michigan State,Sports,College Football,14279451.9,3.0,MI,2025Q4,2025-10,Michigan,44.3467,-85.4102,5
+2025-11-01,Purdue at Michigan,MI,Ann Arbor,48104,Michigan Stadium,,42.2659,-83.7487,Michigan,Sports,College Football,22716723.12,5.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-11-08,Michigan at Michigan State,MI,East Lansing,48824,Spartan Stadium,,42.7286,-84.4849,Michigan State,Sports,College Football,14279451.9,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-11-15,Penn State at Michigan State,MI,East Lansing,48824,Spartan Stadium,,42.7286,-84.4849,Michigan State,Sports,College Football,14279451.9,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-11-29,Ohio State at Michigan,MI,Ann Arbor,48104,Michigan Stadium,,42.2659,-83.7487,Michigan,Sports,College Football,22716723.12,5.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-11-29,Maryland at Michigan State,MI,Detroit,48226,Ford Field,,42.339,-83.0456,Michigan State,Sports,College Football,10123750.0,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-09-14,Chicago Bears at Detroit Lions,Michigan,Detroit,48226,Ford Field,,42.34,-83.0456,Detroit Lions,Sports,Pro Football,10045875.0,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-28,Cleveland Browns at Detroit Lions,Michigan,Detroit,48226,Ford Field,,42.34,-83.0456,Detroit Lions,Sports,Pro Football,10045875.0,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-10-20,Tampa Bay Buccaneers at Detroit Lions,Michigan,Detroit,48226,Ford Field,,42.34,-83.0456,Detroit Lions,Sports,Pro Football,10045875.0,3.0,MI,2025Q4,2025-10,Michigan,44.3467,-85.4102,5
+2025-11-02,Minnesota Vikings at Detroit Lions,Michigan,Detroit,48226,Ford Field,,42.34,-83.0456,Detroit Lions,Sports,Pro Football,10045875.0,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-11-23,New York Giants at Detroit Lions,Michigan,Detroit,48226,Ford Field,,42.34,-83.0456,Detroit Lions,Sports,Pro Football,10045875.0,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-11-27,Green Bay Packers at Detroit Lions (Thanksgiving),Michigan,Detroit,48226,Ford Field,,42.34,-83.0456,Detroit Lions,Sports,Pro Football,10045875.0,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-12-04,Dallas Cowboys at Detroit Lions,Michigan,Detroit,48226,Ford Field,,42.34,-83.0456,Detroit Lions,Sports,Pro Football,10045875.0,3.0,MI,2025Q4,2025-12,Michigan,44.3467,-85.4102,5
+2025-12-21,Pittsburgh Steelers at Detroit Lions,Michigan,Detroit,48226,Ford Field,,42.34,-83.0456,Detroit Lions,Sports,Pro Football,10045875.0,3.0,MI,2025Q4,2025-12,Michigan,44.3467,-85.4102,5
+2025-09-14,Atlanta Falcons at Minnesota Vikings,Minnesota,Minneapolis,55415,U.S. Bank Stadium,,44.9736,-93.2575,Minnesota Vikings,Sports,Pro Football,14141558.6,3.0,MN,2025Q3,2025-09,Minnesota,46.2807,-94.3053,5
+2025-09-21,Cincinnati Bengals at Minnesota Vikings,Minnesota,Minneapolis,55415,U.S. Bank Stadium,,44.9736,-93.2575,Minnesota Vikings,Sports,Pro Football,14141558.6,3.0,MN,2025Q3,2025-09,Minnesota,46.2807,-94.3053,5
+2025-10-19,Philadelphia Eagles at Minnesota Vikings,Minnesota,Minneapolis,55415,U.S. Bank Stadium,,44.9736,-93.2575,Minnesota Vikings,Sports,Pro Football,14141558.6,3.0,MN,2025Q4,2025-10,Minnesota,46.2807,-94.3053,5
+2025-11-09,Baltimore Ravens at Minnesota Vikings,Minnesota,Minneapolis,55415,U.S. Bank Stadium,,44.9736,-93.2575,Minnesota Vikings,Sports,Pro Football,14141558.6,3.0,MN,2025Q4,2025-11,Minnesota,46.2807,-94.3053,5
+2025-11-16,Chicago Bears at Minnesota Vikings,Minnesota,Minneapolis,55415,U.S. Bank Stadium,,44.9736,-93.2575,Minnesota Vikings,Sports,Pro Football,14141558.6,3.0,MN,2025Q4,2025-11,Minnesota,46.2807,-94.3053,5
+2025-12-07,Washington Commanders at Minnesota Vikings,Minnesota,Minneapolis,55415,U.S. Bank Stadium,,44.9736,-93.2575,Minnesota Vikings,Sports,Pro Football,14141558.6,3.0,MN,2025Q4,2025-12,Minnesota,46.2807,-94.3053,5
+2025-12-25,Detroit Lions at Minnesota Vikings (Christmas),Minnesota,Minneapolis,55415,U.S. Bank Stadium,,44.9736,-93.2575,Minnesota Vikings,Sports,Pro Football,14141558.6,3.0,MN,2025Q4,2025-12,Minnesota,46.2807,-94.3053,5
+2026-01-03,Green Bay Packers at Minnesota Vikings,Minnesota,Minneapolis,55415,U.S. Bank Stadium,,44.9736,-93.2575,Minnesota Vikings,Sports,Pro Football,14141558.6,3.0,MN,2026Q1,2026-01,Minnesota,46.2807,-94.3053,5
+2025-08-30,Georgia State at Ole Miss,Mississippi,Oxford,38655,Vaught-Hemingway Stadium,,34.3639,-89.5383,Ole Miss Rebels,Sports,College Football,,,MI,2025Q3,2025-08,Michigan,44.3467,-85.4102,5
+2025-08-30,Mississippi State at Southern Miss,Mississippi,Hattiesburg,39406,M. M. Roberts Stadium,,31.329,-89.331,S. Miss Golden Eagles,Sports,College Football,3731640.0,1.0,MI,2025Q3,2025-08,Michigan,44.3467,-85.4102,5
+2025-09-06,Arizona State at Mississippi State,Mississippi,Starkville,39762,Davis Wade Stadium,,33.4552,-88.7944,Mississippi State Bulldogs,Sports,College Football,11422800.0,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-13,Arkansas at Ole Miss,Mississippi,Oxford,38655,Vaught-Hemingway Stadium,,34.3639,-89.5383,Ole Miss Rebels,Sports,College Football,11613180.0,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-13,Alcorn State at Mississippi State,Mississippi,Starkville,39762,Davis Wade Stadium,,33.4552,-88.7944,Mississippi State Bulldogs,Sports,College Football,11422800.0,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-20,Tulane at Ole Miss,Mississippi,Oxford,38655,Vaught-Hemingway Stadium,,34.3639,-89.5383,Ole Miss Rebels,Sports,College Football,11613180.0,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-20,Northern Illinois at Mississippi State,Mississippi,Starkville,39762,Davis Wade Stadium,,33.4552,-88.7944,Mississippi State Bulldogs,Sports,College Football,11422800.0,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-27,LSU at Ole Miss,Mississippi,Oxford,38655,Vaught-Hemingway Stadium,,34.3639,-89.5383,Ole Miss Rebels,Sports,College Football,11613180.0,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-09-27,Tennessee at Mississippi State,Mississippi,Starkville,39762,Davis Wade Stadium,,33.4552,-88.7944,Mississippi State Bulldogs,Sports,College Football,11422800.0,3.0,MI,2025Q3,2025-09,Michigan,44.3467,-85.4102,5
+2025-10-11,Washington State at Ole Miss,Mississippi,Oxford,38655,Vaught-Hemingway Stadium,,34.3639,-89.5383,Ole Miss Rebels,Sports,College Football,11613180.0,3.0,MI,2025Q4,2025-10,Michigan,44.3467,-85.4102,5
+2025-10-25,Texas at Mississippi State,Mississippi,Starkville,39762,Davis Wade Stadium,,33.4552,-88.7944,Mississippi State Bulldogs,Sports,College Football,11422800.0,3.0,MI,2025Q4,2025-10,Michigan,44.3467,-85.4102,5
+2025-11-01,South Carolina at Ole Miss,Mississippi,Oxford,38655,Vaught-Hemingway Stadium,,34.3639,-89.5383,Ole Miss Rebels,Sports,College Football,11613180.0,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-11-08,The Citadel at Ole Miss,Mississippi,Oxford,38655,Vaught-Hemingway Stadium,,34.3639,-89.5383,Ole Miss Rebels,Sports,College Football,11613180.0,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-11-08,Georgia at Mississippi State,Mississippi,Starkville,39762,Davis Wade Stadium,,33.4552,-88.7944,Mississippi State Bulldogs,Sports,College Football,11422800.0,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-11-15,Florida at Ole Miss,Mississippi,Oxford,38655,Vaught-Hemingway Stadium,,34.3639,-89.5383,Ole Miss Rebels,Sports,College Football,11613180.0,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-11-29,Ole Miss at Mississippi State,Mississippi,Starkville,39762,Davis Wade Stadium,,33.4552,-88.7944,Mississippi State Bulldogs,Sports,College Football,11422800.0,3.0,MI,2025Q4,2025-11,Michigan,44.3467,-85.4102,5
+2025-08-30,Central Arkansas at Missouri,Missouri,Columbia,65203,Faurot Field,,38.9355,-92.3336,Missouri Tigers,Sports,College Football,7972140.0,2.0,MS,2025Q3,2025-08,Mississippi,32.7364,-89.6678,5
+2025-09-06,Kansas at Missouri,Missouri,Columbia,65203,Faurot Field,,38.9355,-92.3336,Missouri Tigers,Sports,College Football,7972140.0,2.0,MS,2025Q3,2025-09,Mississippi,32.7364,-89.6678,5
+2025-09-13,UL-Lafayette at Missouri,Missouri,Columbia,65203,Faurot Field,,38.9355,-92.3336,Missouri Tigers,Sports,College Football,7972140.0,2.0,MS,2025Q3,2025-09,Mississippi,32.7364,-89.6678,5
+2025-09-14,Philadelphia Eagles at Kansas City Chiefs,Missouri,Kansas City,64129,Arrowhead Stadium,,39.049,-94.4839,Kansas City Chiefs,Sports,Pro Football,14671872.0,3.0,MS,2025Q3,2025-09,Mississippi,32.7364,-89.6678,5
+2025-09-20,South Carolina at Missouri,Missouri,Columbia,65203,Faurot Field,,38.9355,-92.3336,Missouri Tigers,Sports,College Football,7972140.0,2.0,MS,2025Q3,2025-09,Mississippi,32.7364,-89.6678,5
+2025-09-27,UMass at Missouri,Missouri,Columbia,65203,Faurot Field,,38.9355,-92.3336,Missouri Tigers,Sports,College Football,7972140.0,2.0,MS,2025Q3,2025-09,Mississippi,32.7364,-89.6678,5
+2025-09-28,Baltimore Ravens at Kansas City Chiefs,Missouri,Kansas City,64129,Arrowhead Stadium,,39.049,-94.4839,Kansas City Chiefs,Sports,Pro Football,14671872.0,3.0,MS,2025Q3,2025-09,Mississippi,32.7364,-89.6678,5
+2025-10-11,Alabama at Missouri,Missouri,Columbia,65203,Faurot Field,,38.9355,-92.3336,Missouri Tigers,Sports,College Football,7972140.0,2.0,MS,2025Q4,2025-10,Mississippi,32.7364,-89.6678,5
+2025-10-12,Detroit Lions at Kansas City Chiefs,Missouri,Kansas City,64129,Arrowhead Stadium,,39.049,-94.4839,Kansas City Chiefs,Sports,Pro Football,14671872.0,3.0,MS,2025Q4,2025-10,Mississippi,32.7364,-89.6678,5
+2025-10-19,Las Vegas Raiders at Kansas City Chiefs,Missouri,Kansas City,64129,Arrowhead Stadium,,39.049,-94.4839,Kansas City Chiefs,Sports,Pro Football,14671872.0,3.0,MS,2025Q4,2025-10,Mississippi,32.7364,-89.6678,5
+2025-10-27,Washington Commanders at Kansas City Chiefs,Missouri,Kansas City,64129,Arrowhead Stadium,,39.049,-94.4839,Kansas City Chiefs,Sports,Pro Football,14671872.0,3.0,MS,2025Q4,2025-10,Mississippi,32.7364,-89.6678,5
+2025-11-08,Texas A&M at Missouri,Missouri,Columbia,65203,Faurot Field,,38.9355,-92.3336,Missouri Tigers,Sports,College Football,7972140.0,2.0,MS,2025Q4,2025-11,Mississippi,32.7364,-89.6678,5
+2025-11-15,Mississippi State at Missouri,Missouri,Columbia,65203,Faurot Field,,38.9355,-92.3336,Missouri Tigers,Sports,College Football,7972140.0,2.0,MS,2025Q4,2025-11,Mississippi,32.7364,-89.6678,5
+2025-11-23,Indianapolis Colts at Kansas City Chiefs,Missouri,Kansas City,64129,Arrowhead Stadium,,39.049,-94.4839,Kansas City Chiefs,Sports,Pro Football,14671872.0,3.0,MS,2025Q4,2025-11,Mississippi,32.7364,-89.6678,5
+2025-12-07,Houston Texans at Kansas City Chiefs,Missouri,Kansas City,64129,Arrowhead Stadium,,39.049,-94.4839,Kansas City Chiefs,Sports,Pro Football,14671872.0,3.0,MS,2025Q4,2025-12,Mississippi,32.7364,-89.6678,5
+2025-12-14,Los Angeles Chargers at Kansas City Chiefs,Missouri,Kansas City,64129,Arrowhead Stadium,,39.049,-94.4839,Kansas City Chiefs,Sports,Pro Football,14671872.0,3.0,MS,2025Q4,2025-12,Mississippi,32.7364,-89.6678,5
+2025-12-25,Denver Broncos at Kansas City Chiefs (Christmas),Missouri,Kansas City,64129,Arrowhead Stadium,,39.049,-94.4839,Kansas City Chiefs,Sports,Pro Football,14671872.0,3.0,MS,2025Q4,2025-12,Mississippi,32.7364,-89.6678,5
+2025-08-28,Buffalo at Minnesota,MN,Minneapolis,55455,Huntington Bank Stadium,,44.9766,-93.2258,Minnesota,Sports,College Football,9672255.9,2.0,MN,2025Q3,2025-08,Minnesota,46.2807,-94.3053,5
+2025-09-06,Northwestern State at Minnesota,MN,Minneapolis,55455,Huntington Bank Stadium,,44.9766,-93.2258,Minnesota,Sports,College Football,9672255.9,2.0,MN,2025Q3,2025-09,Minnesota,46.2807,-94.3053,5
+2025-09-27,Rutgers at Minnesota,MN,Minneapolis,55455,Huntington Bank Stadium,,44.9766,-93.2258,Minnesota,Sports,College Football,9672255.9,2.0,MN,2025Q3,2025-09,Minnesota,46.2807,-94.3053,5
+2025-09-28,Minnesota Renaissance Festival,MN,Shakopee,55379,Renaissance Festival Grounds (Shakopee  MN),,44.7333,-93.5303,,Festival/Fair/Show,Renaissance Festival,68700000.0,5.0,MN,2025Q3,2025-09,Minnesota,46.2807,-94.3053,5
+2025-10-11,Purdue at Minnesota,MN,Minneapolis,55455,Huntington Bank Stadium,,44.9766,-93.2258,Minnesota,Sports,College Football,9672255.9,2.0,MN,2025Q4,2025-10,Minnesota,46.2807,-94.3053,5
+2025-10-17,Nebraska at Minnesota,MN,Minneapolis,55455,Huntington Bank Stadium,,44.9766,-93.2258,Minnesota,Sports,College Football,9672255.9,2.0,MN,2025Q4,2025-10,Minnesota,46.2807,-94.3053,5
+2025-11-01,Michigan State at Minnesota,MN,Minneapolis,55455,Huntington Bank Stadium,,44.9766,-93.2258,Minnesota,Sports,College Football,9672255.9,2.0,MN,2025Q4,2025-11,Minnesota,46.2807,-94.3053,5
+2025-11-29,Wisconsin at Minnesota,MN,Minneapolis,55455,Huntington Bank Stadium,,44.9766,-93.2258,Minnesota,Sports,College Football,9672255.9,2.0,MN,2025Q4,2025-11,Minnesota,46.2807,-94.3053,5
+2025-08-17,Missouri State Fair,MO,Sedalia,NA000,Missouri State Fairgrounds (Sedalia  MO),,38.7041,-93.2283,,Festival/Fair/Show,State/County Fair,61600000.0,5.0,MO,2025Q3,2025-08,Missouri,38.3566,-92.458,5
+2025-08-28,Nebraska at Cincinnati,MO,Kansas City,64129,Arrowhead Stadium,,39.0489,-94.4839,Cincinnati,Sports,College Football,14671872.0,3.0,MO,2025Q3,2025-08,Missouri,38.3566,-92.458,5
+2025-09-13,SMU at Missouri State,MO,Springfield,65897,Robert W. Plaster Stadium,,37.2033,-93.2829,Missouri State,Sports,College Football,3568250.0,1.0,MO,2025Q3,2025-09,Missouri,38.3566,-92.458,5
+2025-10-13,Mississippi State Fair,MS,Jackson,NA000,Mississippi Fairgrounds (Jackson  MS),,32.299,-90.176,,Festival/Fair/Show,State/County Fair,79200000.0,5.0,MS,2025Q4,2025-10,Mississippi,32.7364,-89.6678,5
+2025-02-02,Clash at Bowman Gray,NC,Winston-Salem,27107,Bowman Gray Stadium,,36.0621,-80.2195,,Auto Racing,NASCAR,2405500.0,1.0,NC,2025Q1,2025-02,North Carolina,35.5557,-79.3877,5
+2025-05-18,NASCAR CUP SERIES ALL STAR OPEN RACE,NC,North Wilkesboro,28659,North Wilkesboro Speedway,,36.1587,-81.1484,,Auto Racing,NASCAR,7980000.0,2.0,NC,2025Q2,2025-05,North Carolina,35.5557,-79.3877,5
+2025-05-18,NASCAR CUP SERIES ALL STAR RACE,NC,North Wilkesboro,28659,North Wilkesboro Speedway,,36.1587,-81.1484,,Auto Racing,NASCAR,7980000.0,2.0,NC,2025Q2,2025-05,North Carolina,35.5557,-79.3877,5
+2025-05-25,NASCAR Cup Series at Charlotte,NC,Concord,28027,Charlotte Motor Speedway,,35.351,-80.6869,,Auto Racing,NASCAR,34262060.0,5.0,NC,2025Q2,2025-05,North Carolina,35.5557,-79.3877,5
+2025-08-23,Elon at Duke,NC,Durham,27708,Brooks Field at Wallace Wade Stadium,,36.0002,-78.9382,Duke,Sports,College Football,8716871.6,2.0,NC,2025Q3,2025-08,North Carolina,35.5557,-79.3877,5
+2025-08-23,East Carolina at NC State,NC,Raleigh,27607,Carter–Finley Stadium,,35.8004,-78.7193,NC State,Sports,College Football,10836239.22,3.0,NC,2025Q3,2025-08,North Carolina,35.5557,-79.3877,5
+2025-08-29,Kennesaw State at Wake Forest,NC,Winston-Salem,27105,Allegacy Federal Credit Union Stadium,,36.1311,-80.2542,Wake Forest,Sports,College Football,6646500.0,2.0,NC,2025Q3,2025-08,North Carolina,35.5557,-79.3877,5
+2025-09-01,TCU at North Carolina,NC,Chapel Hill,27514,Kenan Memorial Stadium,,35.9068,-79.0477,North Carolina,Sports,College Football,9614190.0,2.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-09-06,Illinois at Duke,NC,Durham,27708,Brooks Field at Wallace Wade Stadium,,36.0002,-78.9382,Duke,Sports,College Football,8716871.6,2.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-09-06,Western Carolina at Wake Forest,NC,Winston-Salem,27105,Allegacy Federal Credit Union Stadium,,36.1311,-80.2542,Wake Forest,Sports,College Football,6646500.0,2.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-09-06,North Carolina at Charlotte,NC,Charlotte,28223,Jerry Richardson Stadium,,35.3063,-80.7337,Charlotte,Sports,College Football,4192973.2,1.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-09-06,Illinois at Duke,NC,Durham,27708,Wallace Wade Stadium,,36.0002,-78.9382,Duke,Sports,College Football,6785478.48,2.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-09-07,Virginia at NC State,NC,Raleigh,27607,Carter–Finley Stadium,,35.8004,-78.7193,NC State,Sports,College Football,10836239.22,3.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-09-11,NC State at Wake Forest,NC,Winston-Salem,27105,Allegacy Federal Credit Union Stadium,,36.1311,-80.2542,Wake Forest,Sports,College Football,6646500.0,2.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-09-13,Richmond at North Carolina,NC,Chapel Hill,27514,Kenan Memorial Stadium,,35.9068,-79.0477,North Carolina,Sports,College Football,9614190.0,2.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-09-20,NC State at Duke,NC,Durham,27708,Brooks Field at Wallace Wade Stadium,,36.0002,-78.9382,Duke,Sports,College Football,8716871.6,2.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-09-27,Georgia Tech at Wake Forest,NC,Winston-Salem,27105,Allegacy Federal Credit Union Stadium,,36.1311,-80.2542,Wake Forest,Sports,College Football,6646500.0,2.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-09-27,Virginia Tech at NC State,NC,Raleigh,27607,Carter–Finley Stadium,,35.8004,-78.7193,NC State,Sports,College Football,10836239.22,3.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-10-04,Campbell at NC State,NC,Raleigh,27607,Carter–Finley Stadium,,35.8004,-78.7193,NC State,Sports,College Football,10836239.22,3.0,NC,2025Q4,2025-10,North Carolina,35.5557,-79.3877,5
+2025-10-04,Clemson at North Carolina,NC,Chapel Hill,27514,Kenan Memorial Stadium,,35.9068,-79.0477,North Carolina,Sports,College Football,9614190.0,2.0,NC,2025Q4,2025-10,North Carolina,35.5557,-79.3877,5
+2025-10-05,NASCAR Cup Series at Charlotte Road Course,NC,Concord,28027,Charlotte Motor Speedway Road Course,,35.351,-80.6869,,Auto Racing,NASCAR,34626550.0,5.0,NC,2025Q4,2025-10,North Carolina,35.5557,-79.3877,5
+2025-10-18,Georgia Tech at Duke,NC,Durham,27708,Brooks Field at Wallace Wade Stadium,,36.0002,-78.9382,Duke,Sports,College Football,8716871.6,2.0,NC,2025Q4,2025-10,North Carolina,35.5557,-79.3877,5
+2025-10-25,SMU at Wake Forest,NC,Winston-Salem,27105,Allegacy Federal Credit Union Stadium,,36.1311,-80.2542,Wake Forest,Sports,College Football,6646500.0,2.0,NC,2025Q4,2025-10,North Carolina,35.5557,-79.3877,5
+2025-10-25,Virginia at North Carolina,NC,Chapel Hill,27514,Kenan Memorial Stadium,,35.9068,-79.0477,North Carolina,Sports,College Football,9614190.0,2.0,NC,2025Q4,2025-10,North Carolina,35.5557,-79.3877,5
+2025-11-01,Georgia Tech at NC State,NC,Raleigh,27607,Carter–Finley Stadium,,35.8004,-78.7193,NC State,Sports,College Football,10836239.22,3.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-11-08,Stanford at North Carolina,NC,Chapel Hill,27514,Kenan Memorial Stadium,,35.9068,-79.0477,North Carolina,Sports,College Football,9614190.0,2.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-11-15,Virginia at Duke,NC,Durham,27708,Brooks Field at Wallace Wade Stadium,,36.0002,-78.9382,Duke,Sports,College Football,8716871.6,2.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-11-15,North Carolina at Wake Forest,NC,Winston-Salem,27105,Allegacy Federal Credit Union Stadium,,36.1311,-80.2542,Wake Forest,Sports,College Football,6646500.0,2.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-11-21,Florida State at NC State,NC,Raleigh,27607,Carter–Finley Stadium,,35.8004,-78.7193,NC State,Sports,College Football,10836239.22,3.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-11-22,Delaware at Wake Forest,NC,Winston-Salem,27105,Allegacy Federal Credit Union Stadium,,36.1311,-80.2542,Wake Forest,Sports,College Football,6646500.0,2.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-11-22,Duke at North Carolina,NC,Chapel Hill,27514,Kenan Memorial Stadium,,35.9068,-79.0477,North Carolina,Sports,College Football,9614190.0,2.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-11-29,Wake Forest at Duke,NC,Durham,27708,Brooks Field at Wallace Wade Stadium,,36.0002,-78.9382,Duke,Sports,College Football,8716871.6,2.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-11-29,North Carolina at NC State,NC,Raleigh,27607,Carter–Finley Stadium,,35.8004,-78.7193,NC State,Sports,College Football,10836239.22,3.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-12-06,2025 ACC Championship Game,NC,Charlotte,28202,Bank of America Stadium,,35.2252,-80.8525,Neutral site,Sports,College Football,10855715.0,3.0,NC,2025Q4,2025-12,North Carolina,35.5557,-79.3877,5
+2025-09-01,Nebraska State Fair,NE,Grand Island,68801,Nebraska State Fairgrounds (Grand Island  NE),,40.924,-98.3576,,Festival/Fair/Show,State/County Fair,52800000.0,5.0,NE,2025Q3,2025-09,Nebraska,41.5378,-99.7951,5
+2025-09-06,Akron at Nebraska,NE,Lincoln,68588,Memorial Stadium,,40.8136,-96.7026,Nebraska,Sports,College Football,16269494.04,4.0,NE,2025Q3,2025-09,Nebraska,41.5378,-99.7951,5
+2025-09-13,Houston Christian at Nebraska,NE,Lincoln,68588,Memorial Stadium,,40.8136,-96.7026,Nebraska,Sports,College Football,16269494.04,4.0,NE,2025Q3,2025-09,Nebraska,41.5378,-99.7951,5
+2025-09-20,Michigan at Nebraska,NE,Lincoln,68588,Memorial Stadium,,40.8136,-96.7026,Nebraska,Sports,College Football,16269494.04,4.0,NE,2025Q3,2025-09,Nebraska,41.5378,-99.7951,5
+2025-10-04,Michigan State at Nebraska,NE,Lincoln,68588,Memorial Stadium,,40.8136,-96.7026,Nebraska,Sports,College Football,16269494.04,4.0,NE,2025Q4,2025-10,Nebraska,41.5378,-99.7951,5
+2025-10-25,Northwestern at Nebraska,NE,Lincoln,68588,Memorial Stadium,,40.8136,-96.7026,Nebraska,Sports,College Football,16269494.04,4.0,NE,2025Q4,2025-10,Nebraska,41.5378,-99.7951,5
+2025-11-01,USC at Nebraska,NE,Lincoln,68588,Memorial Stadium,,40.8136,-96.7026,Nebraska,Sports,College Football,16269494.04,4.0,NE,2025Q4,2025-11,Nebraska,41.5378,-99.7951,5
+2025-11-28,Iowa at Nebraska,NE,Lincoln,68588,Memorial Stadium,,40.8136,-96.7026,Nebraska,Sports,College Football,16269494.04,4.0,NE,2025Q4,2025-11,Nebraska,41.5378,-99.7951,5
+2025-09-15,Los Angeles Chargers at Las Vegas Raiders,Nevada,Las Vegas,89118,Allegiant Stadium,,36.0908,-115.183,Raiders,Sports,Pro Football,19581900.0,4.0,NV,2025Q3,2025-09,Nevada,39.3289,-116.6312,5
+2025-09-28,Chicago Bears at Las Vegas Raiders,Nevada,Las Vegas,89118,Allegiant Stadium,,36.0908,-115.183,Raiders,Sports,Pro Football,19581900.0,4.0,NV,2025Q3,2025-09,Nevada,39.3289,-116.6312,5
+2025-10-12,Tennessee Titans at Las Vegas Raiders,Nevada,Las Vegas,89118,Allegiant Stadium,,36.0908,-115.183,Raiders,Sports,Pro Football,19581900.0,4.0,NV,2025Q4,2025-10,Nevada,39.3289,-116.6312,5
+2025-11-02,Jacksonville Jaguars at Las Vegas Raiders,Nevada,Las Vegas,89118,Allegiant Stadium,,36.0908,-115.183,Raiders,Sports,Pro Football,19581900.0,4.0,NV,2025Q4,2025-11,Nevada,39.3289,-116.6312,5
+2025-11-07,SEMA Show,Nevada,"Las Vegas, NV",NA000,Las Vegas Convention Center,,36.1317,-115.151,,Convention,Automotive,94800000.0,5.0,NV,2025Q4,2025-11,Nevada,39.3289,-116.6312,5
+2025-11-17,Dallas Cowboys at Las Vegas Raiders,Nevada,Las Vegas,89118,Allegiant Stadium,,36.0908,-115.183,Raiders,Sports,Pro Football,19581900.0,4.0,NV,2025Q4,2025-11,Nevada,39.3289,-116.6312,5
+2025-11-23,Cleveland Browns at Las Vegas Raiders,Nevada,Las Vegas,89118,Allegiant Stadium,,36.0908,-115.183,Raiders,Sports,Pro Football,19581900.0,4.0,NV,2025Q4,2025-11,Nevada,39.3289,-116.6312,5
+2025-12-07,Denver Broncos at Las Vegas Raiders,Nevada,Las Vegas,89118,Allegiant Stadium,,36.0908,-115.183,Raiders,Sports,Pro Football,19581900.0,4.0,NV,2025Q4,2025-12,Nevada,39.3289,-116.6312,5
+2025-12-27,New York Giants at Las Vegas Raiders,Nevada,Las Vegas,89118,Allegiant Stadium,,36.0908,-115.183,Raiders,Sports,Pro Football,19581900.0,4.0,NV,2025Q4,2025-12,Nevada,39.3289,-116.6312,5
+2026-01-03,Kansas City Chiefs at Las Vegas Raiders,Nevada,Las Vegas,89118,Allegiant Stadium,,36.0908,-115.183,Raiders,Sports,Pro Football,19581900.0,4.0,NV,2026Q1,2026-01,Nevada,39.3289,-116.6312,5
+2025-09-07,Pittsburgh Steelers at New York Jets,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q3,2025-09,New Jersey,40.1907,-74.6728,5
+2025-09-14,Buffalo Bills at New York Jets,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q3,2025-09,New Jersey,40.1907,-74.6728,5
+2025-09-21,Kansas City Chiefs at New York Giants,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q3,2025-09,New Jersey,40.1907,-74.6728,5
+2025-09-28,Los Angeles Chargers at New York Giants,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q3,2025-09,New Jersey,40.1907,-74.6728,5
+2025-10-05,Dallas Cowboys at New York Jets,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-10,New Jersey,40.1907,-74.6728,5
+2025-10-09,Philadelphia Eagles at New York Giants,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-10,New Jersey,40.1907,-74.6728,5
+2025-10-19,Carolina Panthers at New York Jets,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-10,New Jersey,40.1907,-74.6728,5
+2025-11-02,San Francisco 49ers at New York Giants,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-11,New Jersey,40.1907,-74.6728,5
+2025-11-09,Cleveland Browns at New York Jets,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-11,New Jersey,40.1907,-74.6728,5
+2025-11-16,Green Bay Packers at New York Giants,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-11,New Jersey,40.1907,-74.6728,5
+2025-11-30,Atlanta Falcons at New York Jets,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-11,New Jersey,40.1907,-74.6728,5
+2025-12-07,Miami Dolphins at New York Jets,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-12,New Jersey,40.1907,-74.6728,5
+2025-12-14,Washington Commanders at New York Giants,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-12,New Jersey,40.1907,-74.6728,5
+2025-12-21,Minnesota Vikings at New York Giants,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-12,New Jersey,40.1907,-74.6728,5
+2025-12-28,New England Patriots at New York Jets,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2025Q4,2025-12,New Jersey,40.1907,-74.6728,5
+2026-01-03,Dallas Cowboys at New York Giants,NewJersey,East Rutherford,07073,MetLife Stadium,,40.8136,-74.0745,New York Giants/Jets,Sports,Pro Football,14281150.0,3.0,NJ,2026Q1,2026-01,New Jersey,40.1907,-74.6728,5
+2025-09-07,Baltimore Ravens at Buffalo Bills,NewYork,Orchard Park,14127,New Era Field,,42.7738,-78.7868,Buffalo Bills,Sports,Pro Football,10777004.0,3.0,NY,2025Q3,2025-09,New York,42.9538,-75.5268,5
+2025-09-18,Miami Dolphins at Buffalo Bills,NewYork,Orchard Park,14127,New Era Field,,42.7738,-78.7868,Buffalo Bills,Sports,Pro Football,10777004.0,3.0,NY,2025Q3,2025-09,New York,42.9538,-75.5268,5
+2025-09-28,New Orleans Saints at Buffalo Bills,NewYork,Orchard Park,14127,New Era Field,,42.7738,-78.7868,Buffalo Bills,Sports,Pro Football,10777004.0,3.0,NY,2025Q3,2025-09,New York,42.9538,-75.5268,5
+2025-10-05,New England Patriots at Buffalo Bills,NewYork,Orchard Park,14127,New Era Field,,42.7738,-78.7868,Buffalo Bills,Sports,Pro Football,10777004.0,3.0,NY,2025Q4,2025-10,New York,42.9538,-75.5268,5
+2025-10-09,NAB Show New York,NewYork,"New York, NY",NA000,Javits Center,,40.7577,-74.0026,,Convention,Broadcast/Media,5520000.0,2.0,NY,2025Q4,2025-10,New York,42.9538,-75.5268,5
+2025-10-12,NY Comic Con,NewYork,"New York, NY",NA000,Javits Center,,40.7577,-74.0026,,Convention,Entertainment/Pop Culture,92250000.0,5.0,NY,2025Q4,2025-10,New York,42.9538,-75.5268,5
+2025-11-02,Kansas City Chiefs at Buffalo Bills,NewYork,Orchard Park,14127,New Era Field,,42.7738,-78.7868,Buffalo Bills,Sports,Pro Football,10777004.0,3.0,NY,2025Q4,2025-11,New York,42.9538,-75.5268,5
+2025-11-16,Tampa Bay Buccaneers at Buffalo Bills,NewYork,Orchard Park,14127,New Era Field,,42.7738,-78.7868,Buffalo Bills,Sports,Pro Football,10777004.0,3.0,NY,2025Q4,2025-11,New York,42.9538,-75.5268,5
+2025-12-07,Cincinnati Bengals at Buffalo Bills,NewYork,Orchard Park,14127,New Era Field,,42.7738,-78.7868,Buffalo Bills,Sports,Pro Football,10777004.0,3.0,NY,2025Q4,2025-12,New York,42.9538,-75.5268,5
+2025-12-28,Philadelphia Eagles at Buffalo Bills,NewYork,Orchard Park,14127,New Era Field,,42.7738,-78.7868,Buffalo Bills,Sports,Pro Football,10777004.0,3.0,NY,2025Q4,2025-12,New York,42.9538,-75.5268,5
+2026-01-03,New York Jets at Buffalo Bills,NewYork,Orchard Park,14127,New Era Field,,42.7738,-78.7868,Buffalo Bills,Sports,Pro Football,10777004.0,3.0,NY,2026Q1,2026-01,New York,42.9538,-75.5268,5
+2025-09-21,NASCAR Cup Series at New Hampshire,NH,Loudon,33070,New Hampshire Motor Speedway,,43.3645,-71.4633,,Auto Racing,NASCAR,40464300.0,5.0,NH,2025Q3,2025-09,New Hampshire,43.6805,-71.5811,6
+2025-08-28,Ohio at Rutgers,NJ,Piscataway,08854,SHI Stadium,,40.5137,-74.4649,Rutgers,Sports,College Football,13467564.5,3.0,NJ,2025Q3,2025-08,New Jersey,40.1907,-74.6728,5
+2025-09-06,Miami (OH) at Rutgers,NJ,Piscataway,08854,SHI Stadium,,40.5137,-74.4649,Rutgers,Sports,College Football,13467564.5,3.0,NJ,2025Q3,2025-09,New Jersey,40.1907,-74.6728,5
+2025-09-13,Norfolk State at Rutgers,NJ,Piscataway,08854,SHI Stadium,,40.5137,-74.4649,Rutgers,Sports,College Football,13467564.5,3.0,NJ,2025Q3,2025-09,New Jersey,40.1907,-74.6728,5
+2025-09-19,Iowa at Rutgers,NJ,Piscataway,08854,SHI Stadium,,40.5137,-74.4649,Rutgers,Sports,College Football,13467564.5,3.0,NJ,2025Q3,2025-09,New Jersey,40.1907,-74.6728,5
+2025-10-18,Oregon at Rutgers,NJ,Piscataway,08854,SHI Stadium,,40.5137,-74.4649,Rutgers,Sports,College Football,13467564.5,3.0,NJ,2025Q4,2025-10,New Jersey,40.1907,-74.6728,5
+2025-11-08,Maryland at Rutgers,NJ,Piscataway,08854,SHI Stadium,,40.5137,-74.4649,Rutgers,Sports,College Football,13467564.5,3.0,NJ,2025Q4,2025-11,New Jersey,40.1907,-74.6728,5
+2025-11-29,Penn State at Rutgers,NJ,Piscataway,08854,SHI Stadium,,40.5137,-74.4649,Rutgers,Sports,College Football,13467564.5,3.0,NJ,2025Q4,2025-11,New Jersey,40.1907,-74.6728,5
+2025-08-17,Santa Fe Indian Market,NM,Santa Fe,87501,Santa Fe Plaza  citywide streets/venues,,35.6885,-105.9378,,Festival/Fair/Show,Other,22900000.0,5.0,NM,2025Q3,2025-08,New Mexico,34.4071,-106.1126,5
+2025-09-14,New Mexico State Fair,NM,Albuquerque,87113,New Mexico State Fairgrounds (Albuquerque  NM),,35.1036,-106.5792,,Festival/Fair/Show,State/County Fair,83600000.0,5.0,NM,2025Q3,2025-09,New Mexico,34.4071,-106.1126,5
+2025-10-12,Albuquerque International Balloon Fiesta,NM,Albuquerque,77074,Balloon Fiesta Park (Albuquerque  NM),,35.187,-106.5976,,Festival/Fair/Show,City/Culture Festival,276000000.0,5.0,NM,2025Q4,2025-10,New Mexico,34.4071,-106.1126,5
+2025-12-31,River of Lights (ABQ BioPark),NM,Albuquerque,87113,ABQ BioPark (Albuquerque  NM),,30.2672,-97.7431,,Festival/Fair/Show,City/Culture Festival,41300000.0,5.0,NM,2025Q4,2025-12,New Mexico,34.4071,-106.1126,5
+2025-09-21,Atlanta Falcons at Carolina Panthers,NorthCarolina,Charlotte,28202,Bank of America Stadium,,35.2258,-80.8528,Carolina Panthers,Sports,Pro Football,10950835.0,3.0,NC,2025Q3,2025-09,North Carolina,35.5557,-79.3877,5
+2025-10-05,Miami Dolphins at Carolina Panthers,NorthCarolina,Charlotte,28202,Bank of America Stadium,,35.2258,-80.8528,Carolina Panthers,Sports,Pro Football,10950835.0,3.0,NC,2025Q4,2025-10,North Carolina,35.5557,-79.3877,5
+2025-10-12,Dallas Cowboys at Carolina Panthers,NorthCarolina,Charlotte,28202,Bank of America Stadium,,35.2258,-80.8528,Carolina Panthers,Sports,Pro Football,10950835.0,3.0,NC,2025Q4,2025-10,North Carolina,35.5557,-79.3877,5
+2025-10-26,Buffalo Bills at Carolina Panthers,NorthCarolina,Charlotte,28202,Bank of America Stadium,,35.2258,-80.8528,Carolina Panthers,Sports,Pro Football,10950835.0,3.0,NC,2025Q4,2025-10,North Carolina,35.5557,-79.3877,5
+2025-11-09,New Orleans Saints at Carolina Panthers,NorthCarolina,Charlotte,28202,Bank of America Stadium,,35.2258,-80.8528,Carolina Panthers,Sports,Pro Football,10950835.0,3.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-11-30,Los Angeles Rams at Carolina Panthers,NorthCarolina,Charlotte,28202,Bank of America Stadium,,35.2258,-80.8528,Carolina Panthers,Sports,Pro Football,10950835.0,3.0,NC,2025Q4,2025-11,North Carolina,35.5557,-79.3877,5
+2025-12-21,Tampa Bay Buccaneers at Carolina Panthers,NorthCarolina,Charlotte,28202,Bank of America Stadium,,35.2258,-80.8528,Carolina Panthers,Sports,Pro Football,10950835.0,3.0,NC,2025Q4,2025-12,North Carolina,35.5557,-79.3877,5
+2025-12-27,Seattle Seahawks at Carolina Panthers,NorthCarolina,Charlotte,28202,Bank of America Stadium,,35.2258,-80.8528,Carolina Panthers,Sports,Pro Football,10950835.0,3.0,NC,2025Q4,2025-12,North Carolina,35.5557,-79.3877,5
+2025-03-16,NASCAR Cup Series at Las Vegas,NV,Las Vegas,89115,Las Vegas Motor Speedway,,36.271,-115.012,,Auto Racing,NASCAR,38099200.0,5.0,NV,2025Q1,2025-03,Nevada,39.3289,-116.6312,5
+2025-09-01,Burning Man,NV,Black Rock City,NA000,Black Rock Desert (temporary city  no fixed venue),,40.7864,-119.2065,,Festival/Fair/Show,Other,,,NV,2025Q3,2025-09,Nevada,39.3289,-116.6312,5
+2025-09-06,UCLA at UNLV,NV,Las Vegas,98105,Allegiant Stadium,,36.0909,-115.1833,UNLV,Sports,College Football,19581900.0,4.0,NV,2025Q3,2025-09,Nevada,39.3289,-116.6312,5
+2025-10-12,NASCAR Cup Series at Las Vegas,NV,Las Vegas,89115,Las Vegas Motor Speedway,,36.271,-115.012,,Auto Racing,NASCAR,67626080.0,5.0,NV,2025Q4,2025-10,Nevada,39.3289,-116.6312,5
+2025-10-19,When We Were Young,NV,Las Vegas,NA000,Las Vegas Festival Grounds (Las Vegas  NV),,25.7617,-80.1918,,Festival/Fair/Show,Music Festival,60400000.0,5.0,NV,2025Q4,2025-10,Nevada,39.3289,-116.6312,5
+2025-12-05,AWS reinvent,NV,"Las Vegas, NV",NA000,Multiple (Venetian  Caesars  Wynn),,36.1189,-115.1731,,Convention,Cloud/Tech,30750000.0,5.0,NV,2025Q4,2025-12,Nevada,39.3289,-116.6312,5
+2025-08-10,NASCAR Cup Series at Watkins Glen,NY,Watkins Glen,14891,Watkins Glen International,,42.336,-76.9271,,Auto Racing,NASCAR,7665000.0,2.0,NY,2025Q3,2025-08,New York,42.9538,-75.5268,5
+2025-09-06,UConn at Syracuse,NY,Syracuse,13244,JMA Wireless Dome,,43.0379,-76.1351,Syracuse,Sports,College Football,11050089.25,3.0,NY,2025Q3,2025-09,New York,42.9538,-75.5268,5
+2025-09-12,Colgate at Syracuse,NY,Syracuse,13244,JMA Wireless Dome,,43.0379,-76.1351,Syracuse,Sports,College Football,11050089.25,3.0,NY,2025Q3,2025-09,New York,42.9538,-75.5268,5
+2025-09-21,Feast of San Gennaro,NY,New York,77070,Little Italy  New York City streets,,36.131,-95.945,,Festival/Fair/Show,City/Culture Festival,315000000.0,5.0,NY,2025Q3,2025-09,New York,42.9538,-75.5268,5
+2025-09-27,Duke at Syracuse,NY,Syracuse,13244,JMA Wireless Dome,,43.0379,-76.1351,Syracuse,Sports,College Football,11050089.25,3.0,NY,2025Q3,2025-09,New York,42.9538,-75.5268,5
+2025-10-18,Pitt at Syracuse,NY,Syracuse,13244,JMA Wireless Dome,,43.0379,-76.1351,Syracuse,Sports,College Football,11050089.25,3.0,NY,2025Q4,2025-10,New York,42.9538,-75.5268,5
+2025-10-19,NYC Wine & Food Festival,NY,New York,10001,Multiple venues across NYC (restaurants  piers  hotels),,35.0844,-106.6504,,Festival/Fair/Show,Food & Drink,18875000.0,4.0,NY,2025Q4,2025-10,New York,42.9538,-75.5268,5
+2025-10-31,North Carolina at Syracuse,NY,Syracuse,13244,JMA Wireless Dome,,43.0379,-76.1351,Syracuse,Sports,College Football,11050089.25,3.0,NY,2025Q4,2025-10,New York,42.9538,-75.5268,5
+2025-11-29,Boston College at Syracuse,NY,Syracuse,13244,JMA Wireless Dome,,43.0379,-76.1351,Syracuse,Sports,College Football,11050089.25,3.0,NY,2025Q4,2025-11,New York,42.9538,-75.5268,5
+2025-08-30,Texas at Ohio State,OH,Columbus,43210,Ohio Stadium,,40.0017,-83.0197,Ohio State,Sports,College Football,21698913.6,5.0,OH,2025Q3,2025-08,Ohio,40.2862,-82.7937,5
+2025-09-06,Grambling at Ohio State,OH,Columbus,43210,Ohio Stadium,,40.0017,-83.0197,Ohio State,Sports,College Football,21698913.6,5.0,OH,2025Q3,2025-09,Ohio,40.2862,-82.7937,5
+2025-09-13,Ohio at Ohio State,OH,Columbus,43210,Ohio Stadium,,40.0017,-83.0197,Ohio State,Sports,College Football,21698913.6,5.0,OH,2025Q3,2025-09,Ohio,40.2862,-82.7937,5
+2025-09-20,Northwestern at Ohio State,OH,Columbus,43210,Ohio Stadium,,40.0017,-83.0197,Ohio State,Sports,College Football,21698913.6,5.0,OH,2025Q3,2025-09,Ohio,40.2862,-82.7937,5
+2025-09-21,Oktoberfest Zinzinnati,OH,Cincinnati,77077,Downtown Cincinnati streets,,42.9634,-85.6681,,Festival/Fair/Show,City/Culture Festival,160300000.0,5.0,OH,2025Q3,2025-09,Ohio,40.2862,-82.7937,5
+2025-10-04,Minnesota at Ohio State,OH,Columbus,43210,Ohio Stadium,,40.0017,-83.0197,Ohio State,Sports,College Football,21698913.6,5.0,OH,2025Q4,2025-10,Ohio,40.2862,-82.7937,5
+2025-11-01,Penn State at Ohio State,OH,Columbus,43210,Ohio Stadium,,40.0017,-83.0197,Ohio State,Sports,College Football,21698913.6,5.0,OH,2025Q4,2025-11,Ohio,40.2862,-82.7937,5
+2025-11-15,UCLA at Ohio State,OH,Columbus,43210,Ohio Stadium,,40.0017,-83.0197,Ohio State,Sports,College Football,21698913.6,5.0,OH,2025Q4,2025-11,Ohio,40.2862,-82.7937,5
+2025-11-22,Rutgers at Ohio State,OH,Columbus,43210,Ohio Stadium,,40.0017,-83.0197,Ohio State,Sports,College Football,21698913.6,5.0,OH,2025Q4,2025-11,Ohio,40.2862,-82.7937,5
+2025-08-30,Texas at Ohio State,Ohio,Columbus,43210,Ohio Stadium,,40.0017,-83.0197,Ohio State Buckeyes,Sports,College Football,14778400.0,3.0,OH,2025Q3,2025-08,Ohio,40.2862,-82.7937,5
+2025-09-07,Cincinnati Bengals at Cleveland Browns,Ohio,Cleveland,44114,FirstEnergy Stadium,,41.5061,-81.6995,Cleveland Browns,Sports,Pro Football,10218197.5,3.0,OH,2025Q3,2025-09,Ohio,40.2862,-82.7937,5
+2025-09-14,Jacksonville Jaguars at Cincinnati Bengals,Ohio,Cincinnati,45202,Paycor Stadium (Formerly Paul Brown Stadium),,39.0954,-84.5161,Cincinnati Bengals,Sports,Pro Football,10203961.25,3.0,OH,2025Q3,2025-09,Ohio,40.2862,-82.7937,5
+2025-09-21,Green Bay Packers at Cleveland Browns,Ohio,Cleveland,44114,FirstEnergy Stadium,,41.5061,-81.6995,Cleveland Browns,Sports,Pro Football,10218197.5,3.0,OH,2025Q3,2025-09,Ohio,40.2862,-82.7937,5
+2025-10-05,Detroit Lions at Cincinnati Bengals,Ohio,Cincinnati,45202,Paycor Stadium (Formerly Paul Brown Stadium),,39.0954,-84.5161,Cincinnati Bengals,Sports,Pro Football,10203961.25,3.0,OH,2025Q4,2025-10,Ohio,40.2862,-82.7937,5
+2025-10-16,Pittsburgh Steelers at Cincinnati Bengals ,Ohio,Cincinnati,45202,Paycor Stadium (Formerly Paul Brown Stadium),,39.0954,-84.5161,Cincinnati Bengals,Sports,Pro Football,10203961.25,3.0,OH,2025Q4,2025-10,Ohio,40.2862,-82.7937,5
+2025-10-19,Miami Dolphins at Cleveland Browns,Ohio,Cleveland,44114,FirstEnergy Stadium,,41.5061,-81.6995,Cleveland Browns,Sports,Pro Football,10218197.5,3.0,OH,2025Q4,2025-10,Ohio,40.2862,-82.7937,5
+2025-10-26,New York Jets at Cincinnati Bengals,Ohio,Cincinnati,45202,Paycor Stadium (Formerly Paul Brown Stadium),,39.0954,-84.5161,Cincinnati Bengals,Sports,Pro Football,10203961.25,3.0,OH,2025Q4,2025-10,Ohio,40.2862,-82.7937,5
+2025-11-02,Chicago Bears at Cincinnati Bengals,Ohio,Cincinnati,45202,Paycor Stadium (Formerly Paul Brown Stadium),,39.0954,-84.5161,Cincinnati Bengals,Sports,Pro Football,10203961.25,3.0,OH,2025Q4,2025-11,Ohio,40.2862,-82.7937,5
+2025-11-16,Baltimore Ravens at Cleveland Browns,Ohio,Cleveland,44114,FirstEnergy Stadium,,41.5061,-81.6995,Cleveland Browns,Sports,Pro Football,10218197.5,3.0,OH,2025Q4,2025-11,Ohio,40.2862,-82.7937,5
+2025-11-23,New England Patriots at Cincinnati Bengals,Ohio,Cincinnati,45202,Paycor Stadium (Formerly Paul Brown Stadium),,39.0954,-84.5161,Cincinnati Bengals,Sports,Pro Football,10203961.25,3.0,OH,2025Q4,2025-11,Ohio,40.2862,-82.7937,5
+2025-11-30,San Francisco 49ers at Cleveland Browns,Ohio,Cleveland,44114,FirstEnergy Stadium,,41.5061,-81.6995,Cleveland Browns,Sports,Pro Football,10218197.5,3.0,OH,2025Q4,2025-11,Ohio,40.2862,-82.7937,5
+2025-12-07,Tennessee Titans at Cleveland Browns,Ohio,Cleveland,44114,FirstEnergy Stadium,,41.5061,-81.6995,Cleveland Browns,Sports,Pro Football,10218197.5,3.0,OH,2025Q4,2025-12,Ohio,40.2862,-82.7937,5
+2025-12-14,Baltimore Ravens at Cincinnati Bengals,Ohio,Cincinnati,45202,Paycor Stadium (Formerly Paul Brown Stadium),,39.0954,-84.5161,Cincinnati Bengals,Sports,Pro Football,10203961.25,3.0,OH,2025Q4,2025-12,Ohio,40.2862,-82.7937,5
+2025-12-21,Buffalo Bills at Cleveland Browns,Ohio,Cleveland,44114,FirstEnergy Stadium,,41.5061,-81.6995,Cleveland Browns,Sports,Pro Football,10218197.5,3.0,OH,2025Q4,2025-12,Ohio,40.2862,-82.7937,5
+2025-12-27,Arizona Cardinals at Cincinnati Bengals,Ohio,Cincinnati,45202,Paycor Stadium (Formerly Paul Brown Stadium),,39.0954,-84.5161,Cincinnati Bengals,Sports,Pro Football,10203961.25,3.0,OH,2025Q4,2025-12,Ohio,40.2862,-82.7937,5
+2025-12-28,Pittsburgh Steelers at Cleveland Browns,Ohio,Cleveland,44114,FirstEnergy Stadium,,41.5061,-81.6995,Cleveland Browns,Sports,Pro Football,10218197.5,3.0,OH,2025Q4,2025-12,Ohio,40.2862,-82.7937,5
+2026-01-03,Cleveland Browns at Cincinnati Bengals,Ohio,Cincinnati,45202,Paycor Stadium (Formerly Paul Brown Stadium),,39.0954,-84.5161,Cincinnati Bengals,Sports,Pro Football,10203961.25,3.0,OH,2026Q1,2026-01,Ohio,40.2862,-82.7937,5
+2025-09-06,Michigan at Oklahoma,OK,Norman,73019,Gaylord Family Oklahoma Memorial Stadium,,35.2059,-97.4423,Oklahoma,Sports,College Football,31912170.0,5.0,OK,2025Q3,2025-09,Oklahoma,35.5889,-97.4943,5
+2025-10-05,Tulsa State Fair,OK,Tulsa,77073,Expo Square / Tulsa State Fairgrounds (Tulsa  OK),,39.103,-84.512,,Festival/Fair/Show,State/County Fair,176000000.0,5.0,OK,2025Q4,2025-10,Oklahoma,35.5889,-97.4943,5
+2025-08-30,Illinois State at Oklahoma,Oklahoma,Norman,73019,Oklahoma Memorial Stadium,,35.2059,-97.4451,Oklahoma Sooners,Sports,College Football,,,OK,2025Q3,2025-08,Oklahoma,35.5889,-97.4943,5
+2025-09-06,Michigan at Oklahoma,Oklahoma,Norman,73019,Oklahoma Memorial Stadium,,35.2059,-97.4451,Oklahoma Sooners,Sports,College Football,9329100.0,2.0,OK,2025Q3,2025-09,Oklahoma,35.5889,-97.4943,5
+2025-09-20,Auburn at Oklahoma,Oklahoma,Norman,73019,Oklahoma Memorial Stadium,,35.2059,-97.4451,Oklahoma Sooners,Sports,College Football,9329100.0,2.0,OK,2025Q3,2025-09,Oklahoma,35.5889,-97.4943,5
+2025-10-04,Kent State at Oklahoma,Oklahoma,Norman,73019,Oklahoma Memorial Stadium,,35.2059,-97.4451,Oklahoma Sooners,Sports,College Football,9329100.0,2.0,OK,2025Q4,2025-10,Oklahoma,35.5889,-97.4943,5
+2025-10-25,Ole Miss at Oklahoma,Oklahoma,Norman,73019,Oklahoma Memorial Stadium,,35.2059,-97.4451,Oklahoma Sooners,Sports,College Football,9329100.0,2.0,OK,2025Q4,2025-10,Oklahoma,35.5889,-97.4943,5
+2025-11-22,Missouri at Oklahoma,Oklahoma,Norman,73019,Oklahoma Memorial Stadium,,35.2059,-97.4451,Oklahoma Sooners,Sports,College Football,9329100.0,2.0,OK,2025Q4,2025-11,Oklahoma,35.5889,-97.4943,5
+2025-11-29,LSU at Oklahoma,Oklahoma,Norman,73019,Oklahoma Memorial Stadium,,35.2059,-97.4451,Oklahoma Sooners,Sports,College Football,9329100.0,2.0,OK,2025Q4,2025-11,Oklahoma,35.5889,-97.4943,5
+2025-08-30,California at Oregon State,OR,Corvallis,97331,Reser Stadium,,44.5595,-123.2817,Oregon State,Sports,College Football,10768200.16,3.0,OR,2025Q3,2025-08,Oregon,43.9336,-120.5583,5
+2025-08-30,Montana State at Oregon,OR,Eugene,97401,Autzen Stadium,,44.0583,-123.0687,Oregon,Sports,College Football,15565500.0,4.0,OR,2025Q3,2025-08,Oregon,43.9336,-120.5583,5
+2025-09-01,Oregon State Fair,OR,Salem,NA000,Oregon State Fairgrounds (Salem  OR),,44.9562,-123.0331,,Festival/Fair/Show,State/County Fair,52800000.0,5.0,OR,2025Q3,2025-09,Oregon,43.9336,-120.5583,5
+2025-09-06,Oklahoma State at Oregon,OR,Eugene,97401,Autzen Stadium,,44.0583,-123.0687,Oregon,Sports,College Football,15565500.0,4.0,OR,2025Q3,2025-09,Oregon,43.9336,-120.5583,5
+2025-09-20,Oregon State at Oregon,OR,Eugene,97401,Autzen Stadium,,44.0583,-123.0687,Oregon,Sports,College Football,15565500.0,4.0,OR,2025Q3,2025-09,Oregon,43.9336,-120.5583,5
+2025-10-04,Iowa at Oregon,OR,Eugene,97401,Autzen Stadium,,44.0583,-123.0687,Oregon,Sports,College Football,15565500.0,4.0,OR,2025Q4,2025-10,Oregon,43.9336,-120.5583,5
+2025-10-11,Wake Forest at Oregon State,OR,Corvallis,97331,Reser Stadium,,44.5595,-123.2817,Oregon State,Sports,College Football,10768200.16,3.0,OR,2025Q4,2025-10,Oregon,43.9336,-120.5583,5
+2025-10-11,Indiana at Oregon,OR,Eugene,97401,Autzen Stadium,,44.0583,-123.0687,Oregon,Sports,College Football,15565500.0,4.0,OR,2025Q4,2025-10,Oregon,43.9336,-120.5583,5
+2025-10-25,Wisconsin at Oregon,OR,Eugene,97401,Autzen Stadium,,44.0583,-123.0687,Oregon,Sports,College Football,15565500.0,4.0,OR,2025Q4,2025-10,Oregon,43.9336,-120.5583,5
+2025-11-01,Northwestern at Oregon,OR,Eugene,97401,Autzen Stadium,,44.0583,-123.0687,,Sports,College Football,15565500.0,4.0,OR,2025Q4,2025-11,Oregon,43.9336,-120.5583,5
+2025-11-14,Minnesota at Oregon,OR,Eugene,97401,Autzen Stadium,,44.0583,-123.0687,Oregon,Sports,College Football,15565500.0,4.0,OR,2025Q4,2025-11,Oregon,43.9336,-120.5583,5
+2025-11-22,USC at Oregon,OR,Eugene,97401,Autzen Stadium,,44.0583,-123.0687,Oregon,Sports,College Football,15565500.0,4.0,OR,2025Q4,2025-11,Oregon,43.9336,-120.5583,5
+2025-06-22,NASCAR Cup Series at Pocono,PA,Long Pond,18334,Pocono Raceway,,41.0544,-75.5116,,Auto Racing,NASCAR,23002980.0,5.0,PA,2025Q2,2025-06,Pennsylvania,40.8781,-77.7996,5
+2025-08-30,Nevada at Penn State,PA,University Park,16802,Beaver Stadium,,40.8122,-77.856,Penn State,Sports,College Football,22499480.64,5.0,PA,2025Q3,2025-08,Pennsylvania,40.8781,-77.7996,5
+2025-08-30,Duquesne at Pitt,PA,Pittsburgh,15212,Acrisure Stadium,,40.4468,-80.0158,Pitt,Sports,College Football,17467308.0,4.0,PA,2025Q3,2025-08,Pennsylvania,40.8781,-77.7996,5
+2025-09-06,Florida International at Penn State,PA,University Park,16802,Beaver Stadium,,40.8122,-77.856,Penn State,Sports,College Football,22499480.64,5.0,PA,2025Q3,2025-09,Pennsylvania,40.8781,-77.7996,5
+2025-09-06,Central Michigan at Pitt,PA,Pittsburgh,15212,Acrisure Stadium,,40.4468,-80.0158,Pitt,Sports,College Football,17467308.0,4.0,PA,2025Q3,2025-09,Pennsylvania,40.8781,-77.7996,5
+2025-09-13,Villanova at Penn State,PA,University Park,16802,Beaver Stadium,,40.8122,-77.856,Penn State,Sports,College Football,22499480.64,5.0,PA,2025Q3,2025-09,Pennsylvania,40.8781,-77.7996,5
+2025-09-27,Oregon at Penn State,PA,University Park,16802,Beaver Stadium,,40.8122,-77.856,Penn State,Sports,College Football,22499480.64,5.0,PA,2025Q3,2025-09,Pennsylvania,40.8781,-77.7996,5
+2025-09-27,Louisville at Pitt,PA,Pittsburgh,15212,Acrisure Stadium,,40.4468,-80.0158,Pitt,Sports,College Football,17467308.0,4.0,PA,2025Q3,2025-09,Pennsylvania,40.8781,-77.7996,5
+2025-10-04,Boston College at Pitt,PA,Pittsburgh,15212,Acrisure Stadium,,40.4468,-80.0158,Pitt,Sports,College Football,17467308.0,4.0,PA,2025Q4,2025-10,Pennsylvania,40.8781,-77.7996,5
+2025-10-11,Northwestern at Penn State,PA,University Park,16802,Beaver Stadium,,40.8122,-77.856,Penn State,Sports,College Football,22499480.64,5.0,PA,2025Q4,2025-10,Pennsylvania,40.8781,-77.7996,5
+2025-10-25,Ohio State at Penn State,PA,University Park,16802,Beaver Stadium,,40.8122,-77.856,,Sports,College Football,22499480.64,5.0,PA,2025Q4,2025-10,Pennsylvania,40.8781,-77.7996,5
+2025-10-25,NC State at Pitt,PA,Pittsburgh,15212,Acrisure Stadium,,40.4468,-80.0158,Pitt,Sports,College Football,17467308.0,4.0,PA,2025Q4,2025-10,Pennsylvania,40.8781,-77.7996,5
+2025-11-08,Indiana at Penn State,PA,University Park,16802,Beaver Stadium,,40.8122,-77.856,Penn State,Sports,College Football,22499480.64,5.0,PA,2025Q4,2025-11,Pennsylvania,40.8781,-77.7996,5
+2025-11-15,Notre Dame at Pitt,PA,Pittsburgh,15212,Acrisure Stadium,,40.4468,-80.0158,Pitt,Sports,College Football,17467308.0,4.0,PA,2025Q4,2025-11,Pennsylvania,40.8781,-77.7996,5
+2025-11-22,Nebraska at Penn State,PA,University Park,16802,Beaver Stadium,,40.8122,-77.856,Penn State,Sports,College Football,22499480.64,5.0,PA,2025Q4,2025-11,Pennsylvania,40.8781,-77.7996,5
+2025-11-29,Miami at Pitt,PA,Pittsburgh,15212,Acrisure Stadium,,40.4468,-80.0158,Pitt,Sports,College Football,17467308.0,4.0,PA,2025Q4,2025-11,Pennsylvania,40.8781,-77.7996,5
+2025-09-04,Dallas Cowboys at Philadelphia Eagles,Pennsylvania,Philadelphia,19148,Lincoln Financial Field,,39.9008,-75.1675,Philadelphia Eagles,Sports,Pro Football,11464690.96,3.0,PA,2025Q3,2025-09,Pennsylvania,40.8781,-77.7996,5
+2025-09-13,Oklahoma at Temple,Pennsylvania,Philadelphia,19148,Lincoln Financial Field,,39.9008,-75.1675,Philadelphia Eagles / Temple,Sports,College Football,15721549.0,4.0,PA,2025Q3,2025-09,Pennsylvania,40.8781,-77.7996,5
+2025-09-14,Seattle Seahawks at Pittsburgh Steelers,Pennsylvania,Pittsburgh,15212,Acrisure Stadium (formerly Heinz Field),,40.4468,-80.0158,Pittsburgh Steelers,Sports,Pro Football,9918000.0,2.0,PA,2025Q3,2025-09,Pennsylvania,40.8781,-77.7996,5
+2025-09-21,Los Angeles Rams at Philadelphia Eagles,Pennsylvania,Philadelphia,19148,Lincoln Financial Field,,39.9008,-75.1675,Philadelphia Eagles,Sports,Pro Football,11464690.96,3.0,PA,2025Q3,2025-09,Pennsylvania,40.8781,-77.7996,5
+2025-10-05,Denver Broncos at Philadelphia Eagles,Pennsylvania,Philadelphia,19148,Lincoln Financial Field,,39.9008,-75.1675,Philadelphia Eagles,Sports,Pro Football,11464690.96,3.0,PA,2025Q4,2025-10,Pennsylvania,40.8781,-77.7996,5
+2025-10-12,Cleveland Browns at Pittsburgh Steelers,Pennsylvania,Pittsburgh,15212,Acrisure Stadium (formerly Heinz Field),,40.4468,-80.0158,Pittsburgh Steelers,Sports,Pro Football,9918000.0,2.0,PA,2025Q4,2025-10,Pennsylvania,40.8781,-77.7996,5
+2025-10-26,New York Giants at Philadelphia Eagles,Pennsylvania,Philadelphia,19148,Lincoln Financial Field,,39.9008,-75.1675,Philadelphia Eagles,Sports,Pro Football,11464690.96,3.0,PA,2025Q4,2025-10,Pennsylvania,40.8781,-77.7996,5
+2025-10-26,Green Bay Packers at Pittsburgh Steelers,Pennsylvania,Pittsburgh,15212,Acrisure Stadium (formerly Heinz Field),,40.4468,-80.0158,Pittsburgh Steelers,Sports,Pro Football,9918000.0,2.0,PA,2025Q4,2025-10,Pennsylvania,40.8781,-77.7996,5
+2025-11-02,Indianapolis Colts at Pittsburgh Steelers,Pennsylvania,Pittsburgh,15212,Acrisure Stadium (formerly Heinz Field),,40.4468,-80.0158,Pittsburgh Steelers,Sports,Pro Football,9918000.0,2.0,PA,2025Q4,2025-11,Pennsylvania,40.8781,-77.7996,5
+2025-11-16,Detroit Lions at Philadelphia Eagles,Pennsylvania,Philadelphia,19148,Lincoln Financial Field,,39.9008,-75.1675,Philadelphia Eagles,Sports,Pro Football,11464690.96,3.0,PA,2025Q4,2025-11,Pennsylvania,40.8781,-77.7996,5
+2025-11-16,Cincinnati Bengals at Pittsburgh Steelers,Pennsylvania,Pittsburgh,15212,Acrisure Stadium (formerly Heinz Field),,40.4468,-80.0158,Pittsburgh Steelers,Sports,Pro Football,9918000.0,2.0,PA,2025Q4,2025-11,Pennsylvania,40.8781,-77.7996,5
+2025-11-28,Chicago Bears at Philadelphia Eagles,Pennsylvania,Philadelphia,19148,Lincoln Financial Field,,39.9008,-75.1675,Philadelphia Eagles,Sports,Pro Football,11464690.96,3.0,PA,2025Q4,2025-11,Pennsylvania,40.8781,-77.7996,5
+2025-11-30,Buffalo Bills at Pittsburgh Steelers,Pennsylvania,Pittsburgh,15212,Acrisure Stadium (formerly Heinz Field),,40.4468,-80.0158,Pittsburgh Steelers,Sports,Pro Football,9918000.0,2.0,PA,2025Q4,2025-11,Pennsylvania,40.8781,-77.7996,5
+2025-12-14,Las Vegas Raiders at Philadelphia Eagles,Pennsylvania,Philadelphia,19148,Lincoln Financial Field,,39.9008,-75.1675,Philadelphia Eagles,Sports,Pro Football,11464690.96,3.0,PA,2025Q4,2025-12,Pennsylvania,40.8781,-77.7996,5
+2025-12-15,Miami Dolphins at Pittsburgh Steelers ,Pennsylvania,Pittsburgh,15212,Acrisure Stadium (formerly Heinz Field),,40.4468,-80.0158,Pittsburgh Steelers,Sports,Pro Football,9918000.0,2.0,PA,2025Q4,2025-12,Pennsylvania,40.8781,-77.7996,5
+2026-01-03,Washington Commanders at Philadelphia Eagles,Pennsylvania,Philadelphia,19148,Lincoln Financial Field,,39.9008,-75.1675,Philadelphia Eagles,Sports,Pro Football,11464690.96,3.0,PA,2026Q1,2026-01,Pennsylvania,40.8781,-77.7996,5
+2026-01-03,Baltimore Ravens at Pittsburgh Steelers,Pennsylvania,Pittsburgh,15212,Acrisure Stadium (formerly Heinz Field),,40.4468,-80.0158,Pittsburgh Steelers,Sports,Pro Football,9918000.0,2.0,PA,2026Q1,2026-01,Pennsylvania,40.8781,-77.7996,5
+2025-08-03,Newport Jazz Festival,RI,Newport,28400,Fort Adams State Park (Newport  RI),,41.4774,-71.3419,,Festival/Fair/Show,Music Festival,7770000.0,2.0,RI,2025Q3,2025-08,Rhode Island,41.6762,-71.5562,7
+2025-04-06,NASCAR Cup Series at Darlington,SC,Darlington,29532,Darlington Raceway,,34.2954,-79.9056,,Auto Racing,NASCAR,14249400.0,3.0,SC,2025Q2,2025-04,South Carolina,33.9169,-80.8964,5
+2025-08-30,LSU at Clemson,SC,Clemson,29634,Memorial Stadium (Frank Howard Field),,34.678,-82.8431,Clemson,Sports,College Football,20812655.0,5.0,SC,2025Q3,2025-08,South Carolina,33.9169,-80.8964,5
+2025-08-31,NASCAR Cup Series at Darlington Playoffs,SC,Darlington,29532,Darlington Raceway,,34.2954,-79.9056,,Auto Racing,NASCAR,11162030.0,3.0,SC,2025Q3,2025-08,South Carolina,33.9169,-80.8964,5
+2025-09-06,Troy at Clemson,SC,Clemson,29634,Memorial Stadium (Frank Howard Field),,34.678,-82.8431,Clemson,Sports,College Football,20812655.0,5.0,SC,2025Q3,2025-09,South Carolina,33.9169,-80.8964,5
+2025-09-20,Syracuse at Clemson,SC,Clemson,29634,Memorial Stadium (Frank Howard Field),,34.678,-82.8431,Clemson,Sports,College Football,20812655.0,5.0,SC,2025Q3,2025-09,South Carolina,33.9169,-80.8964,5
+2025-10-18,SMU at Clemson,SC,Clemson,29634,Memorial Stadium (Frank Howard Field),,34.678,-82.8431,Clemson,Sports,College Football,20812655.0,5.0,SC,2025Q4,2025-10,South Carolina,33.9169,-80.8964,5
+2025-10-19,South Carolina State Fair,SC,Columbia,29201,South Carolina State Fairgrounds (Columbia  SC),,33.9918,-81.0299,,Festival/Fair/Show,State/County Fair,70400000.0,5.0,SC,2025Q4,2025-10,South Carolina,33.9169,-80.8964,5
+2025-11-01,Duke at Clemson,SC,Clemson,29634,Memorial Stadium (Frank Howard Field),,34.678,-82.8431,Clemson,Sports,College Football,20812655.0,5.0,SC,2025Q4,2025-11,South Carolina,33.9169,-80.8964,5
+2025-11-08,Florida State at Clemson,SC,Clemson,29634,Memorial Stadium (Frank Howard Field),,34.678,-82.8431,Clemson,Sports,College Football,20812655.0,5.0,SC,2025Q4,2025-11,South Carolina,33.9169,-80.8964,5
+2025-11-22,Furman at Clemson,SC,Clemson,29634,Memorial Stadium (Frank Howard Field),,34.678,-82.8431,Clemson,Sports,College Football,20812655.0,5.0,SC,2025Q4,2025-11,South Carolina,33.9169,-80.8964,5
+2025-11-29,Clemson at South Carolina,SC,Columbia,29201,Williams–Brice Stadium,,33.9733,-81.0129,South Carolina,Sports,College Football,29157530.46,5.0,SC,2025Q4,2025-11,South Carolina,33.9169,-80.8964,5
+2025-08-10,Sturgis Motorcycle Rally,SD,Sturgis,NA000,Citywide  Sturgis + Black Hills region,,44.4144,-103.509,,Festival/Fair/Show,Other,114500000.0,5.0,SD,2025Q3,2025-08,South Dakota,44.4443,-100.2263,5
+2025-09-01,South Dakota State Fair,SD,Huron,57350,South Dakota State Fairgrounds (Huron  SD),,44.3653,-98.2142,,Festival/Fair/Show,State/County Fair,35200000.0,5.0,SD,2025Q3,2025-09,South Dakota,44.4443,-100.2263,5
+2025-08-30,LSU at Clemson,SouthCarolina,Clemson,29634,Memorial Stadium,,34.678,-82.8439,Clemson Tigers,Sports,College Football,13569600.0,3.0,SC,2025Q3,2025-08,South Carolina,33.9169,-80.8964,5
+2025-09-06,South Carolina State at South Carolina,SouthCarolina,Columbia,29201,Williams-Brice Stadium,,33.9734,-81.02,South Carolina Gamecocks,Sports,College Football,10768640.0,3.0,SC,2025Q3,2025-09,South Carolina,33.9169,-80.8964,5
+2025-09-13,Vanderbilt at South Carolina,SouthCarolina,Columbia,29201,Williams-Brice Stadium,,33.9734,-81.02,South Carolina Gamecocks,Sports,College Football,10768640.0,3.0,SC,2025Q3,2025-09,South Carolina,33.9169,-80.8964,5
+2025-09-27,Kentucky at South Carolina,SouthCarolina,Columbia,29201,Williams-Brice Stadium,,33.9734,-81.02,South Carolina Gamecocks,Sports,College Football,10768640.0,3.0,SC,2025Q3,2025-09,South Carolina,33.9169,-80.8964,5
+2025-10-18,Oklahoma at South Carolina,SouthCarolina,Columbia,29201,Williams-Brice Stadium,,33.9734,-81.02,South Carolina Gamecocks,Sports,College Football,10768640.0,3.0,SC,2025Q4,2025-10,South Carolina,33.9169,-80.8964,5
+2025-10-25,Alabama at South Carolina,SouthCarolina,Columbia,29201,Williams-Brice Stadium,,33.9734,-81.02,South Carolina Gamecocks,Sports,College Football,10768640.0,3.0,SC,2025Q4,2025-10,South Carolina,33.9169,-80.8964,5
+2025-11-22,Coastal Carolina at South Carolina,SouthCarolina,Columbia,29201,Williams-Brice Stadium,,33.9734,-81.02,South Carolina Gamecocks,Sports,College Football,10768640.0,3.0,SC,2025Q4,2025-11,South Carolina,33.9169,-80.8964,5
+2025-11-29,Clemson at South Carolina,SouthCarolina,Columbia,29201,Williams-Brice Stadium,,33.9734,-81.02,South Carolina Gamecocks,Sports,College Football,10768640.0,3.0,SC,2025Q4,2025-11,South Carolina,33.9169,-80.8964,5
+2025-08-30,Charleston Southern at Vanderbilt,Tennessee,Nashville,37212,Vanderbilt Stadium,,36.1392,-86.8075,Vanderbilt Commodores,Sports,College Football,7100800.0,2.0,TN,2025Q3,2025-08,Tennessee,35.858,-86.3505,5
+2025-09-06,East Tennessee State at Tennessee,Tennessee,Knoxville,37916,Neyland Stadium,,35.955,-83.925,Tennessee Volunteers,Sports,College Football,17620530.0,4.0,TN,2025Q3,2025-09,Tennessee,35.858,-86.3505,5
+2025-09-13,Georgia at Tennessee,Tennessee,Knoxville,37916,Neyland Stadium,,35.955,-83.925,Tennessee Volunteers,Sports,College Football,17620530.0,4.0,TN,2025Q3,2025-09,Tennessee,35.858,-86.3505,5
+2025-09-14,Los Angeles Rams at Tennessee Titans,Tennessee,Nashville,37213,Nissan Stadium,,36.1665,-86.7713,Tennessee Titans,Sports,Pro Football,14910687.95,3.0,TN,2025Q3,2025-09,Tennessee,35.858,-86.3505,5
+2025-09-20,UAB at Tennessee,Tennessee,Knoxville,37916,Neyland Stadium,,35.955,-83.925,Tennessee Volunteers,Sports,College Football,17620530.0,4.0,TN,2025Q3,2025-09,Tennessee,35.858,-86.3505,5
+2025-09-20,Arkansas at Memphis,Tennessee,Memphis,38104,Simmons Bank Liberty Stadium,,35.1189,-89.9781,Memphis Tigers,Sports,College Football,13363424.0,3.0,TN,2025Q3,2025-09,Tennessee,35.858,-86.3505,5
+2025-09-20,Georgia State at Vanderbilt,Tennessee,Nashville,37212,Vanderbilt Stadium,,36.1392,-86.8075,Vanderbilt Commodores,Sports,College Football,7100800.0,2.0,TN,2025Q3,2025-09,Tennessee,35.858,-86.3505,5
+2025-09-21,Indianapolis Colts at Tennessee Titans,Tennessee,Nashville,37213,Nissan Stadium,,36.1665,-86.7713,Tennessee Titans,Sports,Pro Football,14910687.95,3.0,TN,2025Q3,2025-09,Tennessee,35.858,-86.3505,5
+2025-09-27,Utah State at Vanderbilt,Tennessee,Nashville,37212,Vanderbilt Stadium,,36.1392,-86.8075,Vanderbilt Commodores,Sports,College Football,7100800.0,2.0,TN,2025Q3,2025-09,Tennessee,35.858,-86.3505,5
+2025-10-11,Arkansas at Tennessee,Tennessee,Knoxville,37916,Neyland Stadium,,35.955,-83.925,Tennessee Volunteers,Sports,College Football,17620530.0,4.0,TN,2025Q4,2025-10,Tennessee,35.858,-86.3505,5
+2025-10-18,LSU at Vanderbilt,Tennessee,Nashville,37212,Vanderbilt Stadium,,36.1392,-86.8075,Vanderbilt Commodores,Sports,College Football,7100800.0,2.0,TN,2025Q4,2025-10,Tennessee,35.858,-86.3505,5
+2025-10-19,New England Patriots at Tennessee Titans,Tennessee,Nashville,37213,Nissan Stadium,,36.1665,-86.7713,Tennessee Titans,Sports,Pro Football,14910687.95,3.0,TN,2025Q4,2025-10,Tennessee,35.858,-86.3505,5
+2025-10-25,Missouri at Vanderbilt,Tennessee,Nashville,37212,Vanderbilt Stadium,,36.1392,-86.8075,Vanderbilt Commodores,Sports,College Football,7100800.0,2.0,TN,2025Q4,2025-10,Tennessee,35.858,-86.3505,5
+2025-11-01,Oklahoma at Tennessee,Tennessee,Knoxville,37916,Neyland Stadium,,35.955,-83.925,Tennessee Volunteers,Sports,College Football,17620530.0,4.0,TN,2025Q4,2025-11,Tennessee,35.858,-86.3505,5
+2025-11-02,Los Angeles Chargers at Tennessee Titans,Tennessee,Nashville,37213,Nissan Stadium,,36.1665,-86.7713,Tennessee Titans,Sports,Pro Football,14910687.95,3.0,TN,2025Q4,2025-11,Tennessee,35.858,-86.3505,5
+2025-11-08,Auburn at Vanderbilt,Tennessee,Nashville,37212,Vanderbilt Stadium,,36.1392,-86.8075,Vanderbilt Commodores,Sports,College Football,7100800.0,2.0,TN,2025Q4,2025-11,Tennessee,35.858,-86.3505,5
+2025-11-15,New Mexico State at Tennessee,Tennessee,Knoxville,37916,Neyland Stadium,,35.955,-83.925,Tennessee Volunteers,Sports,College Football,17620530.0,4.0,TN,2025Q4,2025-11,Tennessee,35.858,-86.3505,5
+2025-11-16,Houston Texans at Tennessee Titans,Tennessee,Nashville,37213,Nissan Stadium,,36.1665,-86.7713,Tennessee Titans,Sports,Pro Football,14910687.95,3.0,TN,2025Q4,2025-11,Tennessee,35.858,-86.3505,5
+2025-11-22,Kentucky at Vanderbilt,Tennessee,Nashville,37212,Vanderbilt Stadium,,36.1392,-86.8075,Vanderbilt Commodores,Sports,College Football,7100800.0,2.0,TN,2025Q4,2025-11,Tennessee,35.858,-86.3505,5
+2025-11-23,Seattle Seahawks at Tennessee Titans,Tennessee,Nashville,37213,Nissan Stadium,,36.1665,-86.7713,Tennessee Titans,Sports,Pro Football,14910687.95,3.0,TN,2025Q4,2025-11,Tennessee,35.858,-86.3505,5
+2025-11-29,Vanderbilt at Tennessee,Tennessee,Knoxville,37916,Neyland Stadium,,35.955,-83.925,Tennessee Volunteers,Sports,College Football,17620530.0,4.0,TN,2025Q4,2025-11,Tennessee,35.858,-86.3505,5
+2025-11-30,Jacksonville Jaguars at Tennessee Titans,Tennessee,Nashville,37213,Nissan Stadium,,36.1665,-86.7713,Tennessee Titans,Sports,Pro Football,14910687.95,3.0,TN,2025Q4,2025-11,Tennessee,35.858,-86.3505,5
+2025-12-21,Kansas City Chiefs at Tennessee Titans,Tennessee,Nashville,37213,Nissan Stadium,,36.1665,-86.7713,Tennessee Titans,Sports,Pro Football,14910687.95,3.0,TN,2025Q4,2025-12,Tennessee,35.858,-86.3505,5
+2025-12-28,New Orleans Saints at Tennessee Titans,Tennessee,Nashville,37213,Nissan Stadium,,36.1665,-86.7713,Tennessee Titans,Sports,Pro Football,14910687.95,3.0,TN,2025Q4,2025-12,Tennessee,35.858,-86.3505,5
+2025-08-30,UTSA at Texas A&M,Texas,College Station,77840,Kyle Field,,30.6103,-96.34,Texas A&M Aggies,Sports,College Football,24260150.0,5.0,TX,2025Q3,2025-08,Texas,31.4757,-99.3312,5
+2025-08-30,Auburn at Baylor,Texas,Waco,76704,McLane Stadium,,31.5639,-97.114,Baylor Bears,Sports,College Football,6954420.0,2.0,TX,2025Q3,2025-08,Texas,31.4757,-99.3312,5
+2025-09-06,Utah State at Texas A&M,Texas,College Station,77840,Kyle Field,,30.6103,-96.34,Texas A&M Aggies,Sports,College Football,24260150.0,5.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-09-06,San Jose State at Texas,Texas,Austin,78712,Texas Memorial Stadium,,30.2836,-97.7325,Texas Longhorns,Sports,College Football,23494040.0,5.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-09-13,UTEP at Texas,Texas,Austin,78712,Texas Memorial Stadium,,30.2836,-97.7325,Texas Longhorns,Sports,College Football,23494040.0,5.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-09-14,New York Giants at Dallas Cowboys,Texas,Arlington,76011,AT&T; Stadium,,32.7473,-97.0945,Dallas Cowboys,Sports,Pro Football,15492000.0,4.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-09-15,Tampa Bay Buccaneers at Houston Texans,Texas,Houston,77054,NRG Stadium,,29.6847,-95.4107,Houston Texans,Sports,Pro Football,12133682.2,3.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-09-27,Auburn at Texas A&M,Texas,College Station,77840,Kyle Field,,30.6103,-96.34,Texas A&M Aggies,Sports,College Football,24260150.0,5.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-09-27,Sam Houston at Texas,Texas,Austin,78712,Texas Memorial Stadium,,30.2836,-97.7325,Texas Longhorns,Sports,College Football,23494040.0,5.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-09-28,Tennessee Titans at Houston Texans,Texas,Houston,77054,NRG Stadium,,29.6847,-95.4107,Houston Texans,Sports,Pro Football,12133682.2,3.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-09-28,Green Bay Packers at Dallas Cowboys,Texas,Arlington,76011,AT&T; Stadium,,32.7473,-97.0945,Dallas Cowboys,Sports,Pro Football,15492000.0,4.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-10-04,Mississippi State at Texas A&M,Texas,College Station,77840,Kyle Field,,30.6103,-96.34,Texas A&M Aggies,Sports,College Football,24260150.0,5.0,TX,2025Q4,2025-10,Texas,31.4757,-99.3312,5
+2025-10-11,Florida at Texas A&M,Texas,College Station,77840,Kyle Field,,30.6103,-96.34,Texas A&M Aggies,Sports,College Football,24260150.0,5.0,TX,2025Q4,2025-10,Texas,31.4757,-99.3312,5
+2025-10-11,Oklahoma vs. Texas (Dallas),Texas,Arlington,76011,AT&T; Stadium,,32.7473,-97.0945,Dallas Cowboys,Sports,College Football,15492000.0,4.0,TX,2025Q4,2025-10,Texas,31.4757,-99.3312,5
+2025-10-19,Washington Commanders at Dallas Cowboys,Texas,Arlington,76011,AT&T; Stadium,,32.7473,-97.0945,Dallas Cowboys,Sports,Pro Football,15492000.0,4.0,TX,2025Q4,2025-10,Texas,31.4757,-99.3312,5
+2025-10-26,San Francisco 49ers at Houston Texans,Texas,Houston,77054,NRG Stadium,,29.6847,-95.4107,Houston Texans,Sports,Pro Football,12133682.2,3.0,TX,2025Q4,2025-10,Texas,31.4757,-99.3312,5
+2025-11-01,Vanderbilt at Texas,Texas,Austin,78712,Texas Memorial Stadium,,30.2836,-97.7325,Texas Longhorns,Sports,College Football,23494040.0,5.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-02,Denver Broncos at Houston Texans,Texas,Houston,77054,NRG Stadium,,29.6847,-95.4107,Houston Texans,Sports,Pro Football,12133682.2,3.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-03,Arizona Cardinals at Dallas Cowboys,Texas,Arlington,76011,AT&T; Stadium,,32.7473,-97.0945,Dallas Cowboys,Sports,Pro Football,15492000.0,4.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-09,Jacksonville Jaguars at Houston Texans,Texas,Houston,77054,NRG Stadium,,29.6847,-95.4107,Houston Texans,Sports,Pro Football,12133682.2,3.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-15,South Carolina at Texas A&M,Texas,College Station,77840,Kyle Field,,30.6103,-96.34,Texas A&M Aggies,Sports,College Football,24260150.0,5.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-20,Buffalo Bills at Houston Texans,Texas,Houston,77054,NRG Stadium,,29.6847,-95.4107,Houston Texans,Sports,Pro Football,12133682.2,3.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-22,Samford at Texas A&M,Texas,College Station,77840,Kyle Field,,30.6103,-96.34,Texas A&M Aggies,Sports,College Football,24260150.0,5.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-22,Arkansas at Texas,Texas,Austin,78712,Texas Memorial Stadium,,30.2836,-97.7325,Texas Longhorns,Sports,College Football,23494040.0,5.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-23,Philadelphia Eagles at Dallas Cowboys,Texas,Arlington,76011,AT&T; Stadium,,32.7473,-97.0945,Dallas Cowboys,Sports,Pro Football,15492000.0,4.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-27,Kansas City Chiefs at Dallas Cowboys (Thanksgiving),Texas,Arlington,76011,AT&T; Stadium,,32.7473,-97.0945,Dallas Cowboys,Sports,Pro Football,15492000.0,4.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-29,Texas A&M at Texas,Texas,Austin,78712,Texas Memorial Stadium,,30.2836,-97.7325,Texas Longhorns,Sports,College Football,23494040.0,5.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-12-14,Arizona Cardinals at Houston Texans,Texas,Houston,77054,NRG Stadium,,29.6847,-95.4107,Houston Texans,Sports,Pro Football,12133682.2,3.0,TX,2025Q4,2025-12,Texas,31.4757,-99.3312,5
+2025-12-14,Minnesota Vikings at Dallas Cowboys,Texas,Arlington,76011,AT&T; Stadium,,32.7473,-97.0945,Dallas Cowboys,Sports,Pro Football,15492000.0,4.0,TX,2025Q4,2025-12,Texas,31.4757,-99.3312,5
+2025-12-21,Las Vegas Raiders at Houston Texans,Texas,Houston,77054,NRG Stadium,,29.6847,-95.4107,Houston Texans,Sports,Pro Football,12133682.2,3.0,TX,2025Q4,2025-12,Texas,31.4757,-99.3312,5
+2025-12-21,Los Angeles Chargers at Dallas Cowboys,Texas,Arlington,76011,AT&T; Stadium,,32.7473,-97.0945,Dallas Cowboys,Sports,Pro Football,15492000.0,4.0,TX,2025Q4,2025-12,Texas,31.4757,-99.3312,5
+2026-01-03,Indianapolis Colts at Houston Texans,Texas,Houston,77054,NRG Stadium,,29.6847,-95.4107,Houston Texans,Sports,Pro Football,12133682.2,3.0,TX,2026Q1,2026-01,Texas,31.4757,-99.3312,5
+2025-04-13,NASCAR Cup Series at Bristol,TN,Bristol,37620,Bristol Motor Speedway,,36.5152,-82.256,,Auto Racing,NASCAR,37009540.0,5.0,TN,2025Q2,2025-04,Tennessee,35.858,-86.3505,5
+2025-06-01,NASCAR Cup Series at Nashville,TN,Lebanon,37090,Nashville Superspeedway,,36.0895,-86.4239,,Auto Racing,NASCAR,10459600.0,3.0,TN,2025Q2,2025-06,Tennessee,35.858,-86.3505,5
+2025-08-23,Wilson County–Tennessee State Fair,TN,Lebanon,77081,James E. Ward Agricultural Center (Lebanon  TN),,38.2544,-104.6091,,Festival/Fair/Show,State/County Fair,105600000.0,5.0,TN,2025Q3,2025-08,Tennessee,35.858,-86.3505,5
+2025-09-13,NASCAR Cup Series at Bristol,TN,Bristol,37620,Bristol Motor Speedway,,36.5152,-82.256,,Auto Racing,NASCAR,41065380.0,5.0,TN,2025Q3,2025-09,Tennessee,35.858,-86.3505,5
+2025-03-02,NASCAR Cup Series at Circuit of the Americas,TX,Austin,78617,Circuit Of The Americas,,30.1346,-97.6359,,Auto Racing,NASCAR,39418800.0,5.0,TX,2025Q1,2025-03,Texas,31.4757,-99.3312,5
+2025-05-04,NASCAR Cup Series at Texas,TX,Fort Worth,76177,Texas Motor Speedway,,33.037,-97.2826,,Auto Racing,NASCAR,39478880.0,5.0,TX,2025Q2,2025-05,Texas,31.4757,-99.3312,5
+2025-08-30,Texas A&M–Commerce at SMU,TX,Dallas,75205,Gerald J. Ford Stadium,,32.8406,-96.7846,SMU,Sports,College Football,10841600.0,3.0,TX,2025Q3,2025-08,Texas,31.4757,-99.3312,5
+2025-09-06,Baylor at SMU,TX,Dallas,75205,Gerald J. Ford Stadium,,32.8406,-96.7846,SMU,Sports,College Football,10841600.0,3.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-09-20,SMU at TCU,TX,Fort Worth,76109,Amon G. Carter Stadium,,32.7096,-97.3657,TCU,Sports,College Football,10902000.0,3.0,TX,2025Q3,2025-09,Texas,31.4757,-99.3312,5
+2025-10-04,Syracuse at SMU,TX,Dallas,75205,Gerald J. Ford Stadium,,32.8406,-96.7846,SMU,Sports,College Football,10841600.0,3.0,TX,2025Q4,2025-10,Texas,31.4757,-99.3312,5
+2025-10-11,Stanford at SMU,TX,Dallas,75205,Gerald J. Ford Stadium,,32.8406,-96.7846,SMU,Sports,College Football,10841600.0,3.0,TX,2025Q4,2025-10,Texas,31.4757,-99.3312,5
+2025-10-12,Austin City Limits Music Festival,TX,Austin,78701,Zilker Park (Austin  TX),,30.2669,-97.7726,,Festival/Fair/Show,Music Festival,134437500.0,5.0,TX,2025Q4,2025-10,Texas,31.4757,-99.3312,5
+2025-11-01,Miami at SMU,TX,Dallas,75205,Gerald J. Ford Stadium,,32.8406,-96.7846,SMU,Sports,College Football,10841600.0,3.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-22,Louisville at SMU,TX,Dallas,75205,Gerald J. Ford Stadium,,32.8406,-96.7846,SMU,Sports,College Football,10841600.0,3.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-11-30,Texas Renaissance Festival,TX,Todd Mission,77363,Texas Renaissance Festival Grounds (Todd Mission  TX),,30.2672,-97.7431,,Festival/Fair/Show,Renaissance Festival,114500000.0,5.0,TX,2025Q4,2025-11,Texas,31.4757,-99.3312,5
+2025-12-23,Austin Trail of Lights,TX,Austin,78701,Zilker Park (Austin  TX),,25.7907,-80.13,,Festival/Fair/Show,City/Culture Festival,88875000.0,5.0,TX,2025Q4,2025-12,Texas,31.4757,-99.3312,5
+2025-09-06,Stanford at BYU,UT,Provo,84604,LaVell Edwards Stadium,,40.2588,-111.6549,BYU,Sports,College Football,19378660.4,4.0,UT,2025Q3,2025-09,Utah,39.3055,-111.6703,5
+2025-09-14,Utah State Fair,UT,Salt Lake City,84101,Utah State Fairpark (Salt Lake City  UT),,40.7721,-111.9261,,Festival/Fair/Show,State/County Fair,44000000.0,5.0,UT,2025Q3,2025-09,Utah,39.3055,-111.6703,5
+2025-03-30,NASCAR Cup Series at Martinsville,VA,Ridgeway,24148,Martinsville Speedway,,36.6335,-79.8515,,Auto Racing,NASCAR,7501560.0,2.0,VA,2025Q1,2025-03,Virginia,37.5215,-78.8537,5
+2025-08-16,NASCAR Cup Series at Richmond,VA,Richmond,23222,Richmond Raceway,,37.589,-77.4201,,Auto Racing,NASCAR,23076060.0,5.0,VA,2025Q3,2025-08,Virginia,37.5215,-78.8537,5
+2025-08-30,Coastal Carolina at Virginia,VA,Charlottesville,22903,Scott Stadium,,38.0316,-78.5136,Virginia,Sports,College Football,11708370.0,3.0,VA,2025Q3,2025-08,Virginia,37.5215,-78.8537,5
+2025-09-06,Vanderbilt at Virginia Tech,VA,Blacksburg,24061,Lane Stadium,,37.2226,-80.4189,Virginia Tech,Sports,College Football,12495020.16,3.0,VA,2025Q3,2025-09,Virginia,37.5215,-78.8537,5
+2025-09-13,Old Dominion at Virginia Tech,VA,Blacksburg,24061,Lane Stadium,,37.2226,-80.4189,Virginia Tech,Sports,College Football,12609438.54,3.0,VA,2025Q3,2025-09,Virginia,37.5215,-78.8537,5
+2025-09-13,William & Mary at Virginia,VA,Charlottesville,22903,Scott Stadium,,38.0316,-78.5136,Virginia,Sports,College Football,11708370.0,3.0,VA,2025Q3,2025-09,Virginia,37.5215,-78.8537,5
+2025-09-20,Wofford at Virginia Tech,VA,Blacksburg,24061,Lane Stadium,,37.2226,-80.4189,Virginia Tech,Sports,College Football,12609438.54,3.0,VA,2025Q3,2025-09,Virginia,37.5215,-78.8537,5
+2025-09-20,Stanford at Virginia,VA,Charlottesville,22903,Scott Stadium,,38.0316,-78.5136,Virginia,Sports,College Football,11708370.0,3.0,VA,2025Q3,2025-09,Virginia,37.5215,-78.8537,5
+2025-09-26,Florida State at Virginia,VA,Charlottesville,22903,Scott Stadium,,38.0316,-78.5136,Virginia,Sports,College Football,11708370.0,3.0,VA,2025Q3,2025-09,Virginia,37.5215,-78.8537,5
+2025-10-04,Wake Forest at Virginia Tech,VA,Blacksburg,24061,Lane Stadium,,37.2226,-80.4189,Virginia Tech,Sports,College Football,12609438.54,3.0,VA,2025Q4,2025-10,Virginia,37.5215,-78.8537,5
+2025-10-05,Virginia State Fair,VA,Doswell,NA000,Meadow Event Park (Doswell  VA),,41.8781,-87.6298,,Festival/Fair/Show,State/County Fair,44000000.0,5.0,VA,2025Q4,2025-10,Virginia,37.5215,-78.8537,5
+2025-10-18,Washington State at Virginia,VA,Charlottesville,22903,Scott Stadium,,38.0316,-78.5136,Virginia,Sports,College Football,11708370.0,3.0,VA,2025Q4,2025-10,Virginia,37.5215,-78.8537,5
+2025-10-24,California at Virginia Tech,VA,Blacksburg,24061,Lane Stadium,,37.2226,-80.4189,Virginia Tech,Sports,College Football,12609438.54,3.0,VA,2025Q4,2025-10,Virginia,37.5215,-78.8537,5
+2025-10-26,NASCAR Cup Series at Martinsville,VA,Ridgeway,24148,Martinsville Speedway,,36.6335,-79.8515,,Auto Racing,NASCAR,11081850.0,3.0,VA,2025Q4,2025-10,Virginia,37.5215,-78.8537,5
+2025-11-01,Louisville at Virginia Tech,VA,Blacksburg,24061,Lane Stadium,,37.2226,-80.4189,Virginia Tech,Sports,College Football,12609438.54,3.0,VA,2025Q4,2025-11,Virginia,37.5215,-78.8537,5
+2025-11-08,Wake Forest at Virginia,VA,Charlottesville,22903,Scott Stadium,,38.0316,-78.5136,Virginia,Sports,College Football,11708370.0,3.0,VA,2025Q4,2025-11,Virginia,37.5215,-78.8537,5
+2025-11-22,Miami at Virginia Tech,VA,Blacksburg,24061,Lane Stadium,,37.2226,-80.4189,Virginia Tech,Sports,College Football,12609438.54,3.0,VA,2025Q4,2025-11,Virginia,37.5215,-78.8537,5
+2025-11-29,Virginia Tech at Virginia,VA,Charlottesville,22903,Scott Stadium,,38.0316,-78.5136,Virginia,Sports,College Football,11708370.0,3.0,VA,2025Q4,2025-11,Virginia,37.5215,-78.8537,5
+2025-09-06,Vanderbilt at Virginia Tech,Virginia,Blacksburg,24061,Lane Stadium,,37.219,-80.4181,Virginia Tech Hokies,Sports,College Football,11025300.0,3.0,VA,2025Q3,2025-09,Virginia,37.5215,-78.8537,5
+2025-08-30,Colorado State at Washington,WA,Seattle,98105,Husky Stadium,,47.65,-122.3019,Washington,Sports,College Football,20217278.5,5.0,WA,2025Q3,2025-08,Washington,47.3826,-120.4472,5
+2025-09-02,Evergreen State Fair,WA,Monroe,98272,Evergreen State Fairgrounds (Monroe  WA),,47.8574,-121.9827,,Festival/Fair/Show,State/County Fair,61600000.0,5.0,WA,2025Q3,2025-09,Washington,47.3826,-120.4472,5
+2025-09-06,UC Davis at Washington,WA,Seattle,98105,Husky Stadium,,47.65,-122.3019,Washington,Sports,College Football,20217278.5,5.0,WA,2025Q3,2025-09,Washington,47.3826,-120.4472,5
+2025-09-20,Washington at Washington State,WA,Pullman,99164,Martin Stadium,,46.7325,-117.1639,Washington State,Sports,College Football,7842576.0,2.0,WA,2025Q3,2025-09,Washington,47.3826,-120.4472,5
+2025-09-21,Washington State Fair (Puyallup),WA,Puyallup,77066,Washington State Fairgrounds (Puyallup  WA),,40.7128,-74.006,,Festival/Fair/Show,State/County Fair,193600000.0,5.0,WA,2025Q3,2025-09,Washington,47.3826,-120.4472,5
+2025-09-27,Ohio State at Washington,WA,Seattle,98105,Husky Stadium,,47.65,-122.3019,Washington,Sports,College Football,20217278.5,5.0,WA,2025Q3,2025-09,Washington,47.3826,-120.4472,5
+2025-10-10,Rutgers at Washington,WA,Seattle,98105,Husky Stadium,,47.65,-122.3019,Washington,Sports,College Football,20217278.5,5.0,WA,2025Q4,2025-10,Washington,47.3826,-120.4472,5
+2025-10-25,Illinois at Washington,WA,Seattle,98105,Husky Stadium,,47.65,-122.3019,Washington,Sports,College Football,20217278.5,5.0,WA,2025Q4,2025-10,Washington,47.3826,-120.4472,5
+2025-11-15,Purdue at Washington,WA,Seattle,98105,Husky Stadium,,47.65,-122.3019,Washington,Sports,College Football,20217278.5,5.0,WA,2025Q4,2025-11,Washington,47.3826,-120.4472,5
+2025-11-29,Oregon at Washington,WA,Seattle,98105,Husky Stadium,,47.65,-122.3019,Washington,Sports,College Football,20217278.5,5.0,WA,2025Q4,2025-11,Washington,47.3826,-120.4472,5
+2025-09-07,San Francisco 49ers at Seattle Seahawks,Washington,Seattle,98134,Luman Field,,47.5952,-122.3316,Seattle Seahawks,Sports,Pro Football,15862442.4,4.0,WA,2025Q3,2025-09,Washington,47.3826,-120.4472,5
+2025-09-21,New Orleans Saints at Seattle Seahawks,Washington,Seattle,98134,Luman Field,,47.5952,-122.3316,Seattle Seahawks,Sports,Pro Football,15862442.4,4.0,WA,2025Q3,2025-09,Washington,47.3826,-120.4472,5
+2025-10-05,Tampa Bay Buccaneers at Seattle Seahawks,Washington,Seattle,98134,Luman Field,,47.5952,-122.3316,Seattle Seahawks,Sports,Pro Football,15862442.4,4.0,WA,2025Q4,2025-10,Washington,47.3826,-120.4472,5
+2025-10-20,Houston Texans at Seattle Seahawks ,Washington,Seattle,98134,Luman Field,,47.5952,-122.3316,Seattle Seahawks,Sports,Pro Football,15862442.4,4.0,WA,2025Q4,2025-10,Washington,47.3826,-120.4472,5
+2025-11-09,Arizona Cardinals at Seattle Seahawks,Washington,Seattle,98134,Luman Field,,47.5952,-122.3316,Seattle Seahawks,Sports,Pro Football,15862442.4,4.0,WA,2025Q4,2025-11,Washington,47.3826,-120.4472,5
+2025-11-30,Minnesota Vikings at Seattle Seahawks,Washington,Seattle,98134,Luman Field,,47.5952,-122.3316,Seattle Seahawks,Sports,Pro Football,15862442.4,4.0,WA,2025Q4,2025-11,Washington,47.3826,-120.4472,5
+2025-12-14,Indianapolis Colts at Seattle Seahawks,Washington,Seattle,98134,Luman Field,,47.5952,-122.3316,Seattle Seahawks,Sports,Pro Football,15862442.4,4.0,WA,2025Q4,2025-12,Washington,47.3826,-120.4472,5
+2025-12-18,Los Angeles Rams at Seattle Seahawks ,Washington,Seattle,98134,Luman Field,,47.5952,-122.3316,Seattle Seahawks,Sports,Pro Football,15862442.4,4.0,WA,2025Q4,2025-12,Washington,47.3826,-120.4472,5
+2025-08-10,Wisconsin State Fair,WI,West Allis,77072,Wisconsin State Fair Park (West Allis  WI),,43.0203,-88.007,,Festival/Fair/Show,State/County Fair,176000000.0,5.0,WI,2025Q3,2025-08,Wisconsin,44.6243,-89.9941,5
+2025-08-28,Miami (OH) at Wisconsin,WI,Madison,53711,Camp Randall Stadium,,43.0699,-89.4125,Wisconsin,Sports,College Football,16957369.52,4.0,WI,2025Q3,2025-08,Wisconsin,44.6243,-89.9941,5
+2025-09-06,Middle Tennessee at Wisconsin,WI,Madison,53711,Camp Randall Stadium,,43.0699,-89.4125,Wisconsin,Sports,College Football,16957369.52,4.0,WI,2025Q3,2025-09,Wisconsin,44.6243,-89.9941,5
+2025-09-20,Maryland at Wisconsin,WI,Madison,53711,Camp Randall Stadium,,43.0699,-89.4125,Wisconsin,Sports,College Football,16957369.52,4.0,WI,2025Q3,2025-09,Wisconsin,44.6243,-89.9941,5
+2025-10-11,Iowa at Wisconsin,WI,Madison,53711,Camp Randall Stadium,,43.0699,-89.4125,Wisconsin,Sports,College Football,16957369.52,4.0,WI,2025Q4,2025-10,Wisconsin,44.6243,-89.9941,5
+2025-10-18,Ohio State at Wisconsin,WI,Madison,53711,Camp Randall Stadium,,43.0699,-89.4125,Wisconsin,Sports,College Football,16957369.52,4.0,WI,2025Q4,2025-10,Wisconsin,44.6243,-89.9941,5
+2025-11-08,Washington at Wisconsin,WI,Madison,53711,Camp Randall Stadium,,43.0699,-89.4125,Wisconsin,Sports,College Football,16957369.52,4.0,WI,2025Q4,2025-11,Wisconsin,44.6243,-89.9941,5
+2025-11-22,Illinois at Wisconsin,WI,Madison,53711,Camp Randall Stadium,,43.0699,-89.4125,Wisconsin,Sports,College Football,16957369.52,4.0,WI,2025Q4,2025-11,Wisconsin,44.6243,-89.9941,5
+2025-09-07,Detroit Lions at Green Bay Packers,Wisconsin,Green Bay,54304,Lambeau Field,,44.5013,-88.0622,Green Bay Packers,Sports,Pro Football,18073242.0,4.0,WI,2025Q3,2025-09,Wisconsin,44.6243,-89.9941,5
+2025-09-11,Washington Commanders at Green Bay Packers,Wisconsin,Green Bay,54304,Lambeau Field,,44.5013,-88.0622,Green Bay Packers,Sports,Pro Football,18073242.0,4.0,WI,2025Q3,2025-09,Wisconsin,44.6243,-89.9941,5
+2025-10-12,Cincinnati Bengals at Green Bay Packers,Wisconsin,Green Bay,54304,Lambeau Field,,44.5013,-88.0622,Green Bay Packers,Sports,Pro Football,18073242.0,4.0,WI,2025Q4,2025-10,Wisconsin,44.6243,-89.9941,5
+2025-11-02,Carolina Panthers at Green Bay Packers,Wisconsin,Green Bay,54304,Lambeau Field,,44.5013,-88.0622,Green Bay Packers,Sports,Pro Football,18073242.0,4.0,WI,2025Q4,2025-11,Wisconsin,44.6243,-89.9941,5
+2025-11-10,Philadelphia Eagles at Green Bay Packers,Wisconsin,Green Bay,54304,Lambeau Field,,44.5013,-88.0622,Green Bay Packers,Sports,Pro Football,18073242.0,4.0,WI,2025Q4,2025-11,Wisconsin,44.6243,-89.9941,5
+2025-11-23,Minnesota Vikings at Green Bay Packers,Wisconsin,Green Bay,54304,Lambeau Field,,44.5013,-88.0622,Green Bay Packers,Sports,Pro Football,18073242.0,4.0,WI,2025Q4,2025-11,Wisconsin,44.6243,-89.9941,5
+2025-12-07,Chicago Bears at Green Bay Packers,Wisconsin,Green Bay,54304,Lambeau Field,,44.5013,-88.0622,Green Bay Packers,Sports,Pro Football,18073242.0,4.0,WI,2025Q4,2025-12,Wisconsin,44.6243,-89.9941,5
+2025-12-27,Baltimore Ravens at Green Bay Packers,Wisconsin,Green Bay,54304,Lambeau Field,,44.5013,-88.0622,Green Bay Packers,Sports,Pro Football,18073242.0,4.0,WI,2025Q4,2025-12,Wisconsin,44.6243,-89.9941,5
+2025-09-13,Pitt at West Virginia,WV,Morgantown,26505,Mountaineer Field at Milan Puskar Stadium,,39.6503,-79.955,West Virginia,Sports,College Football,19661100.0,4.0,WV,2025Q3,2025-09,West Virginia,38.6409,-80.6227,5
+2025-08-16,Wyoming State Fair,WY,Douglas,82633,Wyoming State Fairgrounds (Douglas  WY),,42.7597,-105.382,,Festival/Fair/Show,State/County Fair,10560000.0,3.0,WY,2025Q3,2025-08,Wyoming,42.9957,-107.5512,5
